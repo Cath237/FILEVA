@@ -1,0 +1,10 @@
+{
+  "@@locale": "fr",
+  "appSlogan": "Le fil de vos idées, l’art de votre métier.",
+  "sloganLine1": "Le fil de vos idées,",
+  "sloganLine2": "l’art de votre métier.",
+  "continueButton": "Continuer",
+  "languageChangeLaterNote": "Vous pourrez changer la langue plus tard dans les Paramètres de l’application.",
+  "authPlaceholderTitle": "Authentification",
+  "authPlaceholderBody": "Cet écran sera construit à l’étape suivante."
+}

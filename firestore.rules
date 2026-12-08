@@ -1,0 +1,152 @@
+rules_version = '2';
+
+// FILÉVA – Règles Firestore v1
+// Chaque professionnel n'accède qu'à users/{son uid}/**.
+// Suppression physique (purge) autorisée uniquement 21 jours après deletedAt,
+// vérifiée avec l'horloge du SERVEUR (request.time).
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ---------- Fonctions utilitaires ----------
+    function isOwner(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    // Collections « modifiables » avec suppression douce.
+    // (payments, tombstones et le profil ont leurs propres règles plus bas.)
+    function softDeleteCollections() {
+      return ['clients', 'garmentCategories', 'garmentTypes',
+              'measurementTemplates', 'clientMeasurements',
+              'orders', 'orderFittings', 'orderMedia'];
+    }
+
+    function str(v, max) { return v is string && v.size() <= max; }
+    // Champ facultatif : absent, null ou texte court.
+    function optStr(v, max) { return v == null || (v is string && v.size() <= max); }
+
+    // Contrôles communs à toute écriture
+    function baseOk(uid) {
+      let d = request.resource.data;
+      return d.workshopId == uid
+          && d.id is string && d.id.size() <= 36
+          && d.updatedAt == request.time            // horodatage serveur imposé
+          && d.createdAt is timestamp
+          && d.version is int && d.version >= 1
+          && str(d.deviceId, 64)
+          && (d.get('deletedAt', null) == null || d.deletedAt is timestamp);
+    }
+
+    // Validation de champs propre à chaque collection
+    function typeOk(coll, d) {
+      return (coll == 'clients'
+                && str(d.fullName, 120)
+                && optStr(d.get('phone', null), 40)
+                && optStr(d.get('birthDay', null), 10)
+                && optStr(d.get('photoRemotePath', null), 200)
+                && optStr(d.get('notes', null), 2000))
+          || (coll == 'garmentTypes'
+                && str(d.name, 80) && str(d.categoryId, 36))
+          || (coll == 'garmentCategories'
+                && d.key in ['women', 'men', 'child'])
+          || (coll == 'measurementTemplates'
+                && str(d.name, 120)
+                && d.fields is list && d.fields.size() <= 100
+                && d.unit in ['cm', 'in'])
+          || (coll == 'clientMeasurements'
+                && str(d.clientId, 36)
+                && d.values is list && d.values.size() <= 100)
+          || (coll == 'orders'
+                && str(d.clientId, 36)
+                && d.status in ['pending', 'inProgress', 'fitting',
+                                'ready', 'delivered', 'cancelled']
+                && d.totalAmount is int && d.totalAmount >= 0
+                && optStr(d.get('fabricName', null), 120)
+                && optStr(d.get('color', null), 60))
+          || (coll == 'orderFittings'
+                && str(d.orderId, 36) && str(d.fittingDay, 10))
+          || (coll == 'orderMedia'
+                && str(d.orderId, 36)
+                && d.kind in ['photo', 'video']
+                && (d.get('sizeBytes', null) == null
+                    || (d.sizeBytes is int && d.sizeBytes <= 50 * 1024 * 1024)));
+    }
+
+    function purgeAllowed(data) {
+      return data.get('deletedAt', null) != null
+          && data.deletedAt <= request.time - duration.value(21, 'd');
+    }
+
+    // ---------- Profil : users/{uid} ----------
+    match /users/{uid} {
+      allow read: if isOwner(uid);
+      allow create, update: if isOwner(uid)
+          && request.resource.data.workshopId == uid
+          && request.resource.data.updatedAt == request.time
+          && str(request.resource.data.ownerName, 120);
+      allow delete: if isOwner(uid);   // suppression du compte
+    }
+
+    // ---------- Collections avec suppression douce ----------
+    match /users/{uid}/{coll}/{docId} {
+      allow read: if isOwner(uid) && coll in softDeleteCollections();
+
+      allow create: if isOwner(uid)
+          && coll in softDeleteCollections()
+          && request.resource.id == docId
+          && baseOk(uid)
+          && typeOk(coll, request.resource.data);
+
+      allow update: if isOwner(uid)
+          && coll in softDeleteCollections()
+          && baseOk(uid)
+          && request.resource.data.createdAt == resource.data.createdAt
+          && typeOk(coll, request.resource.data);
+
+      // Purge : seulement les éléments en corbeille depuis ≥ 21 jours.
+      allow delete: if isOwner(uid)
+          && coll in softDeleteCollections()
+          && purgeAllowed(resource.data);
+    }
+
+    // ---------- Paiements : AJOUT SEULEMENT ----------
+    match /users/{uid}/payments/{docId} {
+      allow read: if isOwner(uid);
+
+      allow create: if isOwner(uid)
+          && request.resource.id == docId
+          && baseOk(uid)
+          && request.resource.data.kind in ['advance', 'balance', 'reversal']
+          && request.resource.data.amount is int
+          && request.resource.data.amount > 0
+          && str(request.resource.data.orderId, 36)
+          && request.resource.data.paidAt is timestamp;
+
+      allow update: if false;           // jamais de modification : on ajoute un « reversal »
+
+      // Supprimés uniquement avec leur commande (purgée ou disparue).
+      allow delete: if isOwner(uid)
+          && (!exists(/databases/$(database)/documents/users/$(uid)/orders/$(resource.data.orderId))
+              || purgeAllowed(get(/databases/$(database)/documents/users/$(uid)/orders/$(resource.data.orderId)).data));
+    }
+
+    // ---------- Tombstones : traces des éléments purgés ----------
+    // Empêchent un appareil resté hors ligne de « ressusciter » un élément purgé.
+    match /users/{uid}/tombstones/{docId} {
+      allow read: if isOwner(uid);
+      allow create: if isOwner(uid)
+          && request.resource.data.purgedAt == request.time
+          && str(request.resource.data.entityType, 40)
+          && str(request.resource.data.entityId, 36);
+      allow update: if false;
+      // Conservées 180 jours, puis nettoyables.
+      allow delete: if isOwner(uid)
+          && resource.data.purgedAt <= request.time - duration.value(180, 'd');
+    }
+
+    // Tout le reste est interdit.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

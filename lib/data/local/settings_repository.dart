@@ -1,0 +1,27 @@
+import 'app_database.dart';
+
+/// Clés des préférences locales (table `settings`).
+class SettingsKeys {
+  const SettingsKeys._();
+  static const language = 'language';
+}
+
+/// Lecture / écriture des préférences locales dans SQLite.
+class SettingsRepository {
+  SettingsRepository(this._db);
+
+  final AppDatabase _db;
+
+  Future<String?> getString(String key) async {
+    final row = await (_db.select(_db.settings)
+          ..where((t) => t.key.equals(key)))
+        .getSingleOrNull();
+    return row?.value;
+  }
+
+  Future<void> setString(String key, String value) {
+    return _db.into(_db.settings).insertOnConflictUpdate(
+          SettingsCompanion.insert(key: key, value: value),
+        );
+  }
+}

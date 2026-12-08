@@ -1,0 +1,39 @@
+rules_version = '2';
+
+// FILÉVA – Règles Firebase Storage v1
+// Chemins : users/{uid}/media/{fichier}   users/{uid}/logo/{fichier}
+//           users/{uid}/templates/{fichier}   users/{uid}/clients/{fichier}
+
+service firebase.storage {
+  match /b/{bucket}/o {
+
+    function isOwner(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    match /users/{uid}/media/{file} {
+      allow read: if isOwner(uid);
+      // Photos ≤ 5 Mo ; vidéos (30 s, compressées) ≤ 50 Mo
+      allow write: if isOwner(uid)
+          && ((request.resource.contentType.matches('image/.*')
+               && request.resource.size < 5 * 1024 * 1024)
+           || (request.resource.contentType.matches('video/.*')
+               && request.resource.size < 50 * 1024 * 1024));
+      allow delete: if isOwner(uid);
+    }
+
+    // logo et schémas : ≤ 2 Mo ; photos de clients (facultatives) : ≤ 5 Mo
+    match /users/{uid}/{folder}/{file} {
+      allow read, delete: if isOwner(uid)
+          && folder in ['logo', 'templates', 'clients'];
+      allow write: if isOwner(uid)
+          && folder in ['logo', 'templates', 'clients']
+          && request.resource.contentType.matches('image/.*')
+          && request.resource.size < (folder == 'clients' ? 5 * 1024 * 1024 : 2 * 1024 * 1024);
+    }
+
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

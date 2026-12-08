@@ -1,0 +1,10 @@
+{
+  "@@locale": "en",
+  "appSlogan": "The thread of your ideas, the art of your craft.",
+  "sloganLine1": "The thread of your ideas,",
+  "sloganLine2": "the art of your craft.",
+  "continueButton": "Continue",
+  "languageChangeLaterNote": "You can change the language later in the app Settings.",
+  "authPlaceholderTitle": "Authentication",
+  "authPlaceholderBody": "This screen will be built in the next step."
+}

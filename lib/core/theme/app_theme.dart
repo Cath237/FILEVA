@@ -4,7 +4,7 @@ import 'package:google_fonts/google_fonts.dart';
 import 'fileva_palette.dart';
 
 /// Thèmes clair et sombre de FILÉVA.
-/// Titres : Fraunces (serif). Texte et interface : Nunito.
+/// Titres : Playfair Display (serif). Texte et interface : Nunito.
 class AppTheme {
   const AppTheme._();
 
@@ -45,7 +45,7 @@ class AppTheme {
     final base = GoogleFonts.nunitoTextTheme()
         .apply(bodyColor: p.ink, displayColor: p.ink);
 
-    TextStyle serif(double size, FontWeight weight) => GoogleFonts.fraunces(
+    TextStyle serif(double size, FontWeight weight) => GoogleFonts.playfairDisplay(
           fontSize: size,
           fontWeight: weight,
           color: p.ink,

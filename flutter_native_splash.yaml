@@ -1,0 +1,10 @@
+flutter_native_splash:
+  # Fond crème du logo, identique en mode clair et en mode sombre.
+  color: "#FEF5E4"
+  image: assets/splash/splash_logo.png
+  android: true
+  ios: false
+  web: false
+  android_12:
+    color: "#FEF5E4"
+    image: assets/splash/splash_logo_android12.png

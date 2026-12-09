@@ -2,9 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import 'package:fileva/core/providers/app_providers.dart';
 import 'package:fileva/core/theme/app_theme.dart';
-import 'package:fileva/features/onboarding/presentation/intro_screen.dart';
+import 'package:fileva/features/onboarding/presentation/launch_screen.dart';
 import 'package:fileva/l10n/app_localizations.dart';
 
 Future<void> main() async {
@@ -14,23 +13,24 @@ Future<void> main() async {
   runApp(const ProviderScope(child: FilevaApp()));
 }
 
-class FilevaApp extends ConsumerWidget {
+class FilevaApp extends StatelessWidget {
   const FilevaApp({super.key});
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    final locale = ref.watch(localeProvider);
+  Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       title: 'FILÉVA',
       theme: AppTheme.light(),
       darkTheme: AppTheme.dark(),
       themeMode: ThemeMode.system,
-      locale: locale,
       localizationsDelegates: AppLocalizations.localizationsDelegates,
       supportedLocales: AppLocalizations.supportedLocales,
-      // Intro (logo + slogan) → langue (1er lancement) → authentification → accueil.
-      home: const IntroScreen(),
+      // Langue de l'appareil : anglais si l'appareil est en anglais,
+      // français pour toute autre langue.
+      localeResolutionCallback: (device, supported) =>
+          device?.languageCode == 'en' ? const Locale('en') : const Locale('fr'),
+      home: const LaunchScreen(),
     );
   }
 }

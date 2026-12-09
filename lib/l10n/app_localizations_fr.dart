@@ -18,11 +18,91 @@ class AppLocalizationsFr extends AppLocalizations {
   String get sloganLine2 => 'l’art de votre métier.';
 
   @override
-  String get continueButton => 'Continuer';
+  String get onbNext => 'Suivant';
 
   @override
-  String get languageChangeLaterNote =>
-      'Vous pourrez changer la langue plus tard dans les Paramètres de l’application.';
+  String get onbStart => 'Commencer';
+
+  @override
+  String get onbWelcomeTitle => 'Bienvenue sur FILÉVA';
+
+  @override
+  String get onbWelcomeBody =>
+      'Votre allié intelligent pour gérer votre atelier de couture en toute simplicité.';
+
+  @override
+  String get onbMeasureTitle => 'Prenez vos mesures à votre façon';
+
+  @override
+  String get onbMeasureBody =>
+      'Créez vos propres fiches de mesures avec vos termes, abréviations et symboles.';
+
+  @override
+  String get onbMeasureCardTitle => 'Robe Femme';
+
+  @override
+  String get onbMeasureRow1 => 'Carrure dos (CD)';
+
+  @override
+  String get onbMeasureRow2 => 'Tour poitrine (TP)';
+
+  @override
+  String get onbMeasureRow3 => 'Tour taille (TT)';
+
+  @override
+  String get onbMeasureRow4 => 'Tour hanches (TH)';
+
+  @override
+  String get onbMeasureRow5 => 'Longueur robe (LR)';
+
+  @override
+  String get onbFeature1 => 'Personnalisez vos modèles';
+
+  @override
+  String get onbFeature2 => 'Femme, Homme et Enfant';
+
+  @override
+  String get onbFeature3 => 'Gagnez en précision';
+
+  @override
+  String get onbPlanTitle => 'Organisez votre atelier efficacement';
+
+  @override
+  String get onbPlanBody =>
+      'Planifiez vos commandes, recevez des rappels et suivez vos paiements.';
+
+  @override
+  String get calendarMonthYear => 'Décembre 2026';
+
+  @override
+  String get calendarWeekdays => 'Lun,Mar,Mer,Jeu,Ven,Sam,Dim';
+
+  @override
+  String get onbFittingTitle => 'Rappel d’essayage';
+
+  @override
+  String get onbFittingSubtitle => 'Mme Assatou – Robe longue';
+
+  @override
+  String get onbToday => 'Aujourd’hui';
+
+  @override
+  String get onbDeliveryTitle => 'Livraison prévue';
+
+  @override
+  String get onbDeliverySubtitle => 'M. Pierre – Boubou';
+
+  @override
+  String get onbDeliveryDate => '12/12/2026';
+
+  @override
+  String get onbStat1 => 'Suivez vos revenus';
+
+  @override
+  String get onbStat2 => 'Fidélisez vos clients';
+
+  @override
+  String get onbStat3 => 'Boostez votre activité';
 
   @override
   String get authPlaceholderTitle => 'Authentification';

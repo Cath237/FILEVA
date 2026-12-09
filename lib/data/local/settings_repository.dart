@@ -3,7 +3,9 @@ import 'app_database.dart';
 /// Clés des préférences locales (table `settings`).
 class SettingsKeys {
   const SettingsKeys._();
-  static const language = 'language';
+
+  /// 'true' quand l'utilisatrice a terminé les 3 pages d'accueil.
+  static const onboardingDone = 'onboarding_done';
 }
 
 /// Lecture / écriture des préférences locales dans SQLite.

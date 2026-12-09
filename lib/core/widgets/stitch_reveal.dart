@@ -1,32 +1,34 @@
 import 'dart:math' as math;
+import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
 
 import 'package:fileva/core/theme/fileva_palette.dart';
 
-/// Révèle un contenu (texte) de gauche à droite, guidé par une aiguille qui
-/// coud une ligne de points sous lui. [progress] va de 0 à 1.
+/// Révèle un contenu (texte) de gauche à droite. Un fil doré ondulant, avec
+/// une pointe lumineuse, se déroule sous le texte et laisse derrière lui une
+/// ligne de points de couture. [progress] va de 0 à 1.
 class StitchReveal extends StatelessWidget {
   const StitchReveal({
     super.key,
     required this.progress,
     required this.child,
     this.stitchColor,
-    this.needleColor,
+    this.threadColor,
     this.gap = 8,
   });
 
   final Animation<double> progress;
   final Widget child;
   final Color? stitchColor;
-  final Color? needleColor;
+  final Color? threadColor;
   final double gap;
 
   @override
   Widget build(BuildContext context) {
     final p = FilevaPalette.of(context);
     final stitch = stitchColor ?? p.muted.withValues(alpha: 0.7);
-    final needle = needleColor ?? p.ocre;
+    final thread = threadColor ?? p.ocre;
 
     return AnimatedBuilder(
       animation: progress,
@@ -34,7 +36,7 @@ class StitchReveal extends StatelessWidget {
         final t = Curves.easeInOutCubic.transform(
           progress.value.clamp(0.0, 1.0),
         );
-        // Le texte apparaît juste derrière l'aiguille, avec un bord doux.
+        // Le texte apparaît juste derrière la pointe, avec un bord doux.
         final solid = (t * 1.12 - 0.12).clamp(0.0, 1.0);
         final edge = (t * 1.12).clamp(0.0, 1.0);
 
@@ -59,7 +61,7 @@ class StitchReveal extends StatelessWidget {
               SizedBox(
                 height: 22,
                 child: CustomPaint(
-                  painter: _StitchPainter(t: t, stitch: stitch, needle: needle),
+                  painter: _ThreadPainter(t: t, stitch: stitch, thread: thread),
                 ),
               ),
             ],
@@ -70,77 +72,89 @@ class StitchReveal extends StatelessWidget {
   }
 }
 
-class _StitchPainter extends CustomPainter {
-  _StitchPainter({
+class _ThreadPainter extends CustomPainter {
+  _ThreadPainter({
     required this.t,
     required this.stitch,
-    required this.needle,
+    required this.thread,
   });
 
   final double t;
   final Color stitch;
-  final Color needle;
+  final Color thread;
 
   static const double _dash = 7;
   static const double _gap = 5;
+  static const double _trail = 56;
+  static const double _amp = 5.5;
 
   @override
   void paint(Canvas canvas, Size size) {
     final y = size.height * 0.65;
     final head = size.width * t;
 
-    // Points de piqûre déjà cousus.
-    final line = Paint()
+    // Points de couture déjà posés.
+    final dashPaint = Paint()
       ..color = stitch
       ..strokeWidth = 1.8
       ..strokeCap = StrokeCap.round;
     for (double x = 0; x < head; x += _dash + _gap) {
-      canvas.drawLine(Offset(x, y), Offset(math.min(x + _dash, head), y), line);
+      canvas.drawLine(
+        Offset(x, y),
+        Offset(math.min(x + _dash, head), y),
+        dashPaint,
+      );
     }
 
-    // L'aiguille n'est visible que pendant la couture.
+    // La pointe lumineuse n'existe que pendant le tracé.
     if (t <= 0.001 || t >= 0.999) return;
 
-    // Elle plonge et ressort au rythme des points.
-    final phase = head / (_dash + _gap) * 2 * math.pi;
-    final bob = -math.sin(phase) * 3.5;
-    final tip = Offset(head, y + bob);
-    const len = 20.0;
-    final tail = Offset(tip.dx - len * math.cos(0.6), tip.dy - len * math.sin(0.6));
+    final phase = t * 38;
+    double waveY(double x, double k) =>
+        y + math.sin(x * 0.24 - phase) * _amp * k;
 
-    // Le fil qui suit l'aiguille.
-    final threadEnd = Offset(math.max(0.0, head - 34), y);
-    final thread = Path()
-      ..moveTo(tail.dx, tail.dy)
-      ..quadraticBezierTo(tail.dx - 6, tail.dy + 14, threadEnd.dx, threadEnd.dy);
-    canvas.drawPath(
-      thread,
-      Paint()
-        ..color = needle.withValues(alpha: 0.75)
-        ..style = PaintingStyle.stroke
-        ..strokeWidth = 1.3,
-    );
+    // Fil doré ondulant : fin et transparent à la queue, plus vif vers la pointe.
+    final startX = math.max(0.0, head - _trail);
+    if (head - startX > 2) {
+      final path = Path()..moveTo(startX, y);
+      for (double x = startX; x <= head; x += 2) {
+        final k = (x - startX) / (head - startX);
+        path.lineTo(x, waveY(x, k));
+      }
+      canvas.drawPath(
+        path,
+        Paint()
+          ..style = PaintingStyle.stroke
+          ..strokeWidth = 2.0
+          ..strokeCap = StrokeCap.round
+          ..shader = ui.Gradient.linear(
+            Offset(startX, y),
+            Offset(head, y),
+            [thread.withValues(alpha: 0), thread],
+          ),
+      );
+    }
 
-    // Corps de l'aiguille et chas.
-    canvas.drawLine(
-      tail,
+    // Halo et éclat de la pointe.
+    final tip = Offset(head, waveY(head, 1));
+    canvas.drawCircle(
       tip,
+      11,
       Paint()
-        ..color = needle
-        ..strokeWidth = 2.2
-        ..strokeCap = StrokeCap.round,
+        ..shader = ui.Gradient.radial(
+          tip,
+          11,
+          [thread.withValues(alpha: 0.85), thread.withValues(alpha: 0)],
+        ),
     );
     canvas.drawCircle(
-      tail,
-      2.4,
-      Paint()
-        ..color = needle
-        ..style = PaintingStyle.stroke
-        ..strokeWidth = 1.2,
+      tip,
+      2.6,
+      Paint()..color = Colors.white.withValues(alpha: 0.95),
     );
   }
 
   @override
-  bool shouldRepaint(_StitchPainter old) =>
-      old.t != t || old.stitch != stitch || old.needle != needle;
+  bool shouldRepaint(_ThreadPainter old) =>
+      old.t != t || old.stitch != stitch || old.thread != thread;
 }

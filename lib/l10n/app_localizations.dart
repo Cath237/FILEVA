@@ -116,17 +116,173 @@ abstract class AppLocalizations {
   /// **'l’art de votre métier.'**
   String get sloganLine2;
 
-  /// No description provided for @continueButton.
+  /// No description provided for @onbNext.
   ///
   /// In fr, this message translates to:
-  /// **'Continuer'**
-  String get continueButton;
+  /// **'Suivant'**
+  String get onbNext;
 
-  /// No description provided for @languageChangeLaterNote.
+  /// No description provided for @onbStart.
   ///
   /// In fr, this message translates to:
-  /// **'Vous pourrez changer la langue plus tard dans les Paramètres de l’application.'**
-  String get languageChangeLaterNote;
+  /// **'Commencer'**
+  String get onbStart;
+
+  /// No description provided for @onbWelcomeTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Bienvenue sur FILÉVA'**
+  String get onbWelcomeTitle;
+
+  /// No description provided for @onbWelcomeBody.
+  ///
+  /// In fr, this message translates to:
+  /// **'Votre allié intelligent pour gérer votre atelier de couture en toute simplicité.'**
+  String get onbWelcomeBody;
+
+  /// No description provided for @onbMeasureTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Prenez vos mesures à votre façon'**
+  String get onbMeasureTitle;
+
+  /// No description provided for @onbMeasureBody.
+  ///
+  /// In fr, this message translates to:
+  /// **'Créez vos propres fiches de mesures avec vos termes, abréviations et symboles.'**
+  String get onbMeasureBody;
+
+  /// No description provided for @onbMeasureCardTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Robe Femme'**
+  String get onbMeasureCardTitle;
+
+  /// No description provided for @onbMeasureRow1.
+  ///
+  /// In fr, this message translates to:
+  /// **'Carrure dos (CD)'**
+  String get onbMeasureRow1;
+
+  /// No description provided for @onbMeasureRow2.
+  ///
+  /// In fr, this message translates to:
+  /// **'Tour poitrine (TP)'**
+  String get onbMeasureRow2;
+
+  /// No description provided for @onbMeasureRow3.
+  ///
+  /// In fr, this message translates to:
+  /// **'Tour taille (TT)'**
+  String get onbMeasureRow3;
+
+  /// No description provided for @onbMeasureRow4.
+  ///
+  /// In fr, this message translates to:
+  /// **'Tour hanches (TH)'**
+  String get onbMeasureRow4;
+
+  /// No description provided for @onbMeasureRow5.
+  ///
+  /// In fr, this message translates to:
+  /// **'Longueur robe (LR)'**
+  String get onbMeasureRow5;
+
+  /// No description provided for @onbFeature1.
+  ///
+  /// In fr, this message translates to:
+  /// **'Personnalisez vos modèles'**
+  String get onbFeature1;
+
+  /// No description provided for @onbFeature2.
+  ///
+  /// In fr, this message translates to:
+  /// **'Femme, Homme et Enfant'**
+  String get onbFeature2;
+
+  /// No description provided for @onbFeature3.
+  ///
+  /// In fr, this message translates to:
+  /// **'Gagnez en précision'**
+  String get onbFeature3;
+
+  /// No description provided for @onbPlanTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Organisez votre atelier efficacement'**
+  String get onbPlanTitle;
+
+  /// No description provided for @onbPlanBody.
+  ///
+  /// In fr, this message translates to:
+  /// **'Planifiez vos commandes, recevez des rappels et suivez vos paiements.'**
+  String get onbPlanBody;
+
+  /// No description provided for @calendarMonthYear.
+  ///
+  /// In fr, this message translates to:
+  /// **'Décembre 2026'**
+  String get calendarMonthYear;
+
+  /// No description provided for @calendarWeekdays.
+  ///
+  /// In fr, this message translates to:
+  /// **'Lun,Mar,Mer,Jeu,Ven,Sam,Dim'**
+  String get calendarWeekdays;
+
+  /// No description provided for @onbFittingTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Rappel d’essayage'**
+  String get onbFittingTitle;
+
+  /// No description provided for @onbFittingSubtitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Mme Assatou – Robe longue'**
+  String get onbFittingSubtitle;
+
+  /// No description provided for @onbToday.
+  ///
+  /// In fr, this message translates to:
+  /// **'Aujourd’hui'**
+  String get onbToday;
+
+  /// No description provided for @onbDeliveryTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Livraison prévue'**
+  String get onbDeliveryTitle;
+
+  /// No description provided for @onbDeliverySubtitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'M. Pierre – Boubou'**
+  String get onbDeliverySubtitle;
+
+  /// No description provided for @onbDeliveryDate.
+  ///
+  /// In fr, this message translates to:
+  /// **'12/12/2026'**
+  String get onbDeliveryDate;
+
+  /// No description provided for @onbStat1.
+  ///
+  /// In fr, this message translates to:
+  /// **'Suivez vos revenus'**
+  String get onbStat1;
+
+  /// No description provided for @onbStat2.
+  ///
+  /// In fr, this message translates to:
+  /// **'Fidélisez vos clients'**
+  String get onbStat2;
+
+  /// No description provided for @onbStat3.
+  ///
+  /// In fr, this message translates to:
+  /// **'Boostez votre activité'**
+  String get onbStat3;
 
   /// No description provided for @authPlaceholderTitle.
   ///

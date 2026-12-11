@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 
+import 'package:fileva/core/widgets/thread_loader.dart';
+
 /// Bouton principal (52 dp, coins 16 dp). `onPressed == null` = désactivé.
-/// Le loader « aiguille qui coud » remplacera l'indicateur à l'étape Auth.
+/// En chargement, le texte laisse place au fil doré qui coud.
 class PrimaryButton extends StatelessWidget {
   const PrimaryButton({
     super.key,
@@ -16,18 +18,18 @@ class PrimaryButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final onPrimary = Theme.of(context).colorScheme.onPrimary;
     return SizedBox(
       width: double.infinity,
       height: 52,
       child: FilledButton(
         onPressed: isLoading ? null : onPressed,
-        child: isLoading
-            ? const SizedBox(
-                width: 22,
-                height: 22,
-                child: CircularProgressIndicator(strokeWidth: 2.5),
+        style: isLoading
+            ? FilledButton.styleFrom(
+                disabledBackgroundColor: Theme.of(context).colorScheme.primary,
               )
-            : Text(label),
+            : null,
+        child: isLoading ? ThreadLoader(color: onPrimary) : Text(label),
       ),
     );
   }

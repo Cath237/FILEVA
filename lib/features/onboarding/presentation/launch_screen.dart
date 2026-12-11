@@ -4,12 +4,13 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import 'package:fileva/core/config/dev_flags.dart';
 import 'package:fileva/core/providers/app_providers.dart';
 import 'package:fileva/core/theme/fileva_palette.dart';
 import 'package:fileva/core/widgets/fileva_logo.dart';
 import 'package:fileva/core/widgets/stitch_reveal.dart';
 import 'package:fileva/data/local/settings_repository.dart';
-import 'package:fileva/features/auth/presentation/auth_placeholder_screen.dart';
+import 'package:fileva/features/auth/presentation/auth_screen.dart';
 import 'package:fileva/features/onboarding/presentation/onboarding_screen.dart';
 import 'package:fileva/l10n/app_localizations.dart';
 
@@ -64,25 +65,23 @@ class _LaunchScreenState extends ConsumerState<LaunchScreen>
       final done = await ref
           .read(settingsRepositoryProvider)
           .getString(SettingsKeys.onboardingDone);
-      _returning = done == 'true';
+      // Phase de conception : les 3 pages d'accueil restent visibles à chaque
+      // lancement (voir core/config/dev_flags.dart).
+      _returning = done == 'true' && !kAlwaysShowOnboarding;
     } catch (_) {
       _returning = false;
     }
     if (!mounted) return;
 
-    if (!_returning) {
-      // Premier lancement : le logo reste au centre une seconde, puis l'accueil.
-      await Future<void>.delayed(const Duration(milliseconds: 450));
-      _go();
-      return;
-    }
-
+    // Parcours : ouverture (logo + slogan) → 3 pages → authentification → application.
     final reduceMotion = WidgetsBinding
         .instance.platformDispatcher.accessibilityFeatures.disableAnimations;
     if (reduceMotion) {
       _controller.value = 1;
       await Future<void>.delayed(const Duration(milliseconds: 1000));
     } else {
+      _controller.duration =
+          Duration(milliseconds: _returning ? 2400 : 3200);
       await _controller.forward();
       await Future<void>.delayed(const Duration(milliseconds: 350));
     }
@@ -93,7 +92,7 @@ class _LaunchScreenState extends ConsumerState<LaunchScreen>
     if (_navigated || !mounted) return;
     _navigated = true;
     final Widget next =
-        _returning ? const AuthPlaceholderScreen() : const OnboardingScreen();
+        _returning ? const AuthScreen() : const OnboardingScreen();
     Navigator.of(context).pushReplacement(
       PageRouteBuilder<void>(
         transitionDuration: const Duration(milliseconds: 800),

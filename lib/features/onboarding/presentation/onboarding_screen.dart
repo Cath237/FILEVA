@@ -3,8 +3,9 @@ import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'package:fileva/core/providers/app_providers.dart';
+import 'package:fileva/core/widgets/thread_page_route.dart';
 import 'package:fileva/data/local/settings_repository.dart';
-import 'package:fileva/features/auth/presentation/auth_placeholder_screen.dart';
+import 'package:fileva/features/auth/presentation/auth_screen.dart';
 import 'package:fileva/features/onboarding/presentation/widgets/measure_page.dart';
 import 'package:fileva/features/onboarding/presentation/widgets/onboarding_common.dart';
 import 'package:fileva/features/onboarding/presentation/widgets/plan_page.dart';
@@ -50,12 +51,7 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
         .setString(SettingsKeys.onboardingDone, 'true');
     if (!mounted) return;
     Navigator.of(context).pushReplacement(
-      PageRouteBuilder<void>(
-        transitionDuration: const Duration(milliseconds: 600),
-        pageBuilder: (_, _, _) => const AuthPlaceholderScreen(),
-        transitionsBuilder: (_, animation, _, child) =>
-            FadeTransition(opacity: animation, child: child),
-      ),
+      ThreadPageRoute<void>(page: const AuthScreen()),
     );
   }
 

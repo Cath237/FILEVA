@@ -31,6 +31,79 @@
   "onbStat1": "Suivez vos revenus",
   "onbStat2": "Fidélisez vos clients",
   "onbStat3": "Boostez votre activité",
-  "authPlaceholderTitle": "Authentification",
-  "authPlaceholderBody": "Cet écran sera construit à l’étape suivante."
+  "authTabSignIn": "Connexion",
+  "authTabSignUp": "Créer un compte",
+  "authWelcomeBack": "Bon retour parmi nous !",
+  "authWelcomeWorkshop": "Bienvenue dans votre atelier",
+  "authMethodPhone": "Téléphone",
+  "authMethodEmail": "Email",
+  "authPhoneLabel": "Numéro de téléphone",
+  "authGetCode": "Recevoir le code",
+  "authEmailLabel": "Adresse email",
+  "authPasswordLabel": "Mot de passe",
+  "authForgotPassword": "Mot de passe oublié ?",
+  "authSignInButton": "Se connecter",
+  "authOr": "ou",
+  "authGoogle": "Continuer avec Google",
+  "authNoAccount": "Pas encore de compte ?",
+  "authHaveAccount": "Déjà un compte ?",
+  "authFullNameLabel": "Nom complet",
+  "authTermsPrefix": "J’accepte les ",
+  "authTermsLink1": "conditions d’utilisation",
+  "authTermsAnd": " et la ",
+  "authTermsLink2": "politique de confidentialité",
+  "authCreateButton": "Créer mon compte",
+  "authStrengthWeak": "Faible",
+  "authStrengthMedium": "Moyen",
+  "authStrengthStrong": "Solide",
+  "authOfflineBanner": "Vous êtes hors ligne. Une connexion internet est nécessaire pour vous connecter la première fois.",
+  "authHintName": "Ex. : Awa Mballa",
+  "authHintPhone": "6 12 34 56 78",
+  "authHintEmail": "nom@exemple.com",
+  "authHintPassword": "8 caractères minimum",
+  "countryPickerTitle": "Choisir l’indicatif",
+  "otpTitle": "Entrez le code reçu",
+  "otpSentTo": "Code envoyé au {phone}",
+  "@otpSentTo": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "otpChangeNumber": "Modifier le numéro",
+  "otpResend": "Renvoyer le code",
+  "otpResendIn": "Renvoyer le code dans {seconds} s",
+  "@otpResendIn": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "forgotTitle": "Mot de passe oublié",
+  "forgotBody": "Entrez votre adresse email : nous vous enverrons un lien pour choisir un nouveau mot de passe.",
+  "forgotSend": "Envoyer le lien de réinitialisation",
+  "forgotSentTitle": "Vérifiez votre boîte mail",
+  "forgotSentBody": "Un lien de réinitialisation a été envoyé à {email}.",
+  "@forgotSentBody": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "forgotBack": "Retour à la connexion",
+  "errPhoneInvalid": "Ce numéro ne semble pas valide. Vérifiez l’indicatif et le numéro.",
+  "errOtpWrong": "Code incorrect. Réessayez ou demandez un nouveau code.",
+  "errEmailInvalid": "Cette adresse email n’est pas valide.",
+  "errPasswordShort": "Le mot de passe doit contenir au moins 8 caractères.",
+  "errCredentials": "Email ou mot de passe incorrect.",
+  "errAccountExists": "Un compte existe déjà avec ces informations. Voulez-vous vous connecter ?",
+  "errTooMany": "Trop de tentatives. Réessayez dans quelques minutes.",
+  "errOffline": "Une connexion internet est nécessaire pour vous connecter la première fois.",
+  "errUnknown": "Une erreur est survenue. Réessayez.",
+  "errNameShort": "Entrez votre nom.",
+  "postAuthTitle": "Compte prêt",
+  "postAuthBody": "La configuration de votre atelier (nom, logo, adresse) arrive à l’étape suivante."
 }

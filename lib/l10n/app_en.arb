@@ -31,6 +31,79 @@
   "onbStat1": "Track your income",
   "onbStat2": "Retain your clients",
   "onbStat3": "Boost your business",
-  "authPlaceholderTitle": "Authentication",
-  "authPlaceholderBody": "This screen will be built in the next step."
+  "authTabSignIn": "Sign in",
+  "authTabSignUp": "Create account",
+  "authWelcomeBack": "Welcome back!",
+  "authWelcomeWorkshop": "Welcome to your workshop",
+  "authMethodPhone": "Phone",
+  "authMethodEmail": "Email",
+  "authPhoneLabel": "Phone number",
+  "authGetCode": "Get the code",
+  "authEmailLabel": "Email address",
+  "authPasswordLabel": "Password",
+  "authForgotPassword": "Forgot password?",
+  "authSignInButton": "Sign in",
+  "authOr": "or",
+  "authGoogle": "Continue with Google",
+  "authNoAccount": "No account yet?",
+  "authHaveAccount": "Already have an account?",
+  "authFullNameLabel": "Full name",
+  "authTermsPrefix": "I accept the ",
+  "authTermsLink1": "terms of use",
+  "authTermsAnd": " and the ",
+  "authTermsLink2": "privacy policy",
+  "authCreateButton": "Create my account",
+  "authStrengthWeak": "Weak",
+  "authStrengthMedium": "Fair",
+  "authStrengthStrong": "Strong",
+  "authOfflineBanner": "You are offline. An internet connection is needed to sign in the first time.",
+  "authHintName": "E.g. Awa Mballa",
+  "authHintPhone": "6 12 34 56 78",
+  "authHintEmail": "name@example.com",
+  "authHintPassword": "At least 8 characters",
+  "countryPickerTitle": "Choose country code",
+  "otpTitle": "Enter the code you received",
+  "otpSentTo": "Code sent to {phone}",
+  "@otpSentTo": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "otpChangeNumber": "Change number",
+  "otpResend": "Resend code",
+  "otpResendIn": "Resend code in {seconds} s",
+  "@otpResendIn": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "forgotTitle": "Forgot password",
+  "forgotBody": "Enter your email address: we will send you a link to choose a new password.",
+  "forgotSend": "Send reset link",
+  "forgotSentTitle": "Check your inbox",
+  "forgotSentBody": "A reset link was sent to {email}.",
+  "@forgotSentBody": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "forgotBack": "Back to sign in",
+  "errPhoneInvalid": "This number doesn’t look valid. Check the country code and the number.",
+  "errOtpWrong": "Wrong code. Try again or request a new one.",
+  "errEmailInvalid": "This email address isn’t valid.",
+  "errPasswordShort": "The password must be at least 8 characters long.",
+  "errCredentials": "Incorrect email or password.",
+  "errAccountExists": "An account already exists with these details. Do you want to sign in?",
+  "errTooMany": "Too many attempts. Try again in a few minutes.",
+  "errOffline": "An internet connection is needed to sign in the first time.",
+  "errUnknown": "Something went wrong. Please try again.",
+  "errNameShort": "Enter your name.",
+  "postAuthTitle": "Account ready",
+  "postAuthBody": "Setting up your workshop (name, logo, address) comes in the next step."
 }

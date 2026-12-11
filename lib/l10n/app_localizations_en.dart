@@ -105,9 +105,177 @@ class AppLocalizationsEn extends AppLocalizations {
   String get onbStat3 => 'Boost your business';
 
   @override
-  String get authPlaceholderTitle => 'Authentication';
+  String get authTabSignIn => 'Sign in';
 
   @override
-  String get authPlaceholderBody =>
-      'This screen will be built in the next step.';
+  String get authTabSignUp => 'Create account';
+
+  @override
+  String get authWelcomeBack => 'Welcome back!';
+
+  @override
+  String get authWelcomeWorkshop => 'Welcome to your workshop';
+
+  @override
+  String get authMethodPhone => 'Phone';
+
+  @override
+  String get authMethodEmail => 'Email';
+
+  @override
+  String get authPhoneLabel => 'Phone number';
+
+  @override
+  String get authGetCode => 'Get the code';
+
+  @override
+  String get authEmailLabel => 'Email address';
+
+  @override
+  String get authPasswordLabel => 'Password';
+
+  @override
+  String get authForgotPassword => 'Forgot password?';
+
+  @override
+  String get authSignInButton => 'Sign in';
+
+  @override
+  String get authOr => 'or';
+
+  @override
+  String get authGoogle => 'Continue with Google';
+
+  @override
+  String get authNoAccount => 'No account yet?';
+
+  @override
+  String get authHaveAccount => 'Already have an account?';
+
+  @override
+  String get authFullNameLabel => 'Full name';
+
+  @override
+  String get authTermsPrefix => 'I accept the ';
+
+  @override
+  String get authTermsLink1 => 'terms of use';
+
+  @override
+  String get authTermsAnd => ' and the ';
+
+  @override
+  String get authTermsLink2 => 'privacy policy';
+
+  @override
+  String get authCreateButton => 'Create my account';
+
+  @override
+  String get authStrengthWeak => 'Weak';
+
+  @override
+  String get authStrengthMedium => 'Fair';
+
+  @override
+  String get authStrengthStrong => 'Strong';
+
+  @override
+  String get authOfflineBanner =>
+      'You are offline. An internet connection is needed to sign in the first time.';
+
+  @override
+  String get authHintName => 'E.g. Awa Mballa';
+
+  @override
+  String get authHintPhone => '6 12 34 56 78';
+
+  @override
+  String get authHintEmail => 'name@example.com';
+
+  @override
+  String get authHintPassword => 'At least 8 characters';
+
+  @override
+  String get countryPickerTitle => 'Choose country code';
+
+  @override
+  String get otpTitle => 'Enter the code you received';
+
+  @override
+  String otpSentTo(String phone) {
+    return 'Code sent to $phone';
+  }
+
+  @override
+  String get otpChangeNumber => 'Change number';
+
+  @override
+  String get otpResend => 'Resend code';
+
+  @override
+  String otpResendIn(int seconds) {
+    return 'Resend code in $seconds s';
+  }
+
+  @override
+  String get forgotTitle => 'Forgot password';
+
+  @override
+  String get forgotBody =>
+      'Enter your email address: we will send you a link to choose a new password.';
+
+  @override
+  String get forgotSend => 'Send reset link';
+
+  @override
+  String get forgotSentTitle => 'Check your inbox';
+
+  @override
+  String forgotSentBody(String email) {
+    return 'A reset link was sent to $email.';
+  }
+
+  @override
+  String get forgotBack => 'Back to sign in';
+
+  @override
+  String get errPhoneInvalid =>
+      'This number doesn’t look valid. Check the country code and the number.';
+
+  @override
+  String get errOtpWrong => 'Wrong code. Try again or request a new one.';
+
+  @override
+  String get errEmailInvalid => 'This email address isn’t valid.';
+
+  @override
+  String get errPasswordShort =>
+      'The password must be at least 8 characters long.';
+
+  @override
+  String get errCredentials => 'Incorrect email or password.';
+
+  @override
+  String get errAccountExists =>
+      'An account already exists with these details. Do you want to sign in?';
+
+  @override
+  String get errTooMany => 'Too many attempts. Try again in a few minutes.';
+
+  @override
+  String get errOffline =>
+      'An internet connection is needed to sign in the first time.';
+
+  @override
+  String get errUnknown => 'Something went wrong. Please try again.';
+
+  @override
+  String get errNameShort => 'Enter your name.';
+
+  @override
+  String get postAuthTitle => 'Account ready';
+
+  @override
+  String get postAuthBody =>
+      'Setting up your workshop (name, logo, address) comes in the next step.';
 }

@@ -284,17 +284,329 @@ abstract class AppLocalizations {
   /// **'Boostez votre activité'**
   String get onbStat3;
 
-  /// No description provided for @authPlaceholderTitle.
+  /// No description provided for @authTabSignIn.
   ///
   /// In fr, this message translates to:
-  /// **'Authentification'**
-  String get authPlaceholderTitle;
+  /// **'Connexion'**
+  String get authTabSignIn;
 
-  /// No description provided for @authPlaceholderBody.
+  /// No description provided for @authTabSignUp.
   ///
   /// In fr, this message translates to:
-  /// **'Cet écran sera construit à l’étape suivante.'**
-  String get authPlaceholderBody;
+  /// **'Créer un compte'**
+  String get authTabSignUp;
+
+  /// No description provided for @authWelcomeBack.
+  ///
+  /// In fr, this message translates to:
+  /// **'Bon retour parmi nous !'**
+  String get authWelcomeBack;
+
+  /// No description provided for @authWelcomeWorkshop.
+  ///
+  /// In fr, this message translates to:
+  /// **'Bienvenue dans votre atelier'**
+  String get authWelcomeWorkshop;
+
+  /// No description provided for @authMethodPhone.
+  ///
+  /// In fr, this message translates to:
+  /// **'Téléphone'**
+  String get authMethodPhone;
+
+  /// No description provided for @authMethodEmail.
+  ///
+  /// In fr, this message translates to:
+  /// **'Email'**
+  String get authMethodEmail;
+
+  /// No description provided for @authPhoneLabel.
+  ///
+  /// In fr, this message translates to:
+  /// **'Numéro de téléphone'**
+  String get authPhoneLabel;
+
+  /// No description provided for @authGetCode.
+  ///
+  /// In fr, this message translates to:
+  /// **'Recevoir le code'**
+  String get authGetCode;
+
+  /// No description provided for @authEmailLabel.
+  ///
+  /// In fr, this message translates to:
+  /// **'Adresse email'**
+  String get authEmailLabel;
+
+  /// No description provided for @authPasswordLabel.
+  ///
+  /// In fr, this message translates to:
+  /// **'Mot de passe'**
+  String get authPasswordLabel;
+
+  /// No description provided for @authForgotPassword.
+  ///
+  /// In fr, this message translates to:
+  /// **'Mot de passe oublié ?'**
+  String get authForgotPassword;
+
+  /// No description provided for @authSignInButton.
+  ///
+  /// In fr, this message translates to:
+  /// **'Se connecter'**
+  String get authSignInButton;
+
+  /// No description provided for @authOr.
+  ///
+  /// In fr, this message translates to:
+  /// **'ou'**
+  String get authOr;
+
+  /// No description provided for @authGoogle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Continuer avec Google'**
+  String get authGoogle;
+
+  /// No description provided for @authNoAccount.
+  ///
+  /// In fr, this message translates to:
+  /// **'Pas encore de compte ?'**
+  String get authNoAccount;
+
+  /// No description provided for @authHaveAccount.
+  ///
+  /// In fr, this message translates to:
+  /// **'Déjà un compte ?'**
+  String get authHaveAccount;
+
+  /// No description provided for @authFullNameLabel.
+  ///
+  /// In fr, this message translates to:
+  /// **'Nom complet'**
+  String get authFullNameLabel;
+
+  /// No description provided for @authTermsPrefix.
+  ///
+  /// In fr, this message translates to:
+  /// **'J’accepte les '**
+  String get authTermsPrefix;
+
+  /// No description provided for @authTermsLink1.
+  ///
+  /// In fr, this message translates to:
+  /// **'conditions d’utilisation'**
+  String get authTermsLink1;
+
+  /// No description provided for @authTermsAnd.
+  ///
+  /// In fr, this message translates to:
+  /// **' et la '**
+  String get authTermsAnd;
+
+  /// No description provided for @authTermsLink2.
+  ///
+  /// In fr, this message translates to:
+  /// **'politique de confidentialité'**
+  String get authTermsLink2;
+
+  /// No description provided for @authCreateButton.
+  ///
+  /// In fr, this message translates to:
+  /// **'Créer mon compte'**
+  String get authCreateButton;
+
+  /// No description provided for @authStrengthWeak.
+  ///
+  /// In fr, this message translates to:
+  /// **'Faible'**
+  String get authStrengthWeak;
+
+  /// No description provided for @authStrengthMedium.
+  ///
+  /// In fr, this message translates to:
+  /// **'Moyen'**
+  String get authStrengthMedium;
+
+  /// No description provided for @authStrengthStrong.
+  ///
+  /// In fr, this message translates to:
+  /// **'Solide'**
+  String get authStrengthStrong;
+
+  /// No description provided for @authOfflineBanner.
+  ///
+  /// In fr, this message translates to:
+  /// **'Vous êtes hors ligne. Une connexion internet est nécessaire pour vous connecter la première fois.'**
+  String get authOfflineBanner;
+
+  /// No description provided for @authHintName.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ex. : Awa Mballa'**
+  String get authHintName;
+
+  /// No description provided for @authHintPhone.
+  ///
+  /// In fr, this message translates to:
+  /// **'6 12 34 56 78'**
+  String get authHintPhone;
+
+  /// No description provided for @authHintEmail.
+  ///
+  /// In fr, this message translates to:
+  /// **'nom@exemple.com'**
+  String get authHintEmail;
+
+  /// No description provided for @authHintPassword.
+  ///
+  /// In fr, this message translates to:
+  /// **'8 caractères minimum'**
+  String get authHintPassword;
+
+  /// No description provided for @countryPickerTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Choisir l’indicatif'**
+  String get countryPickerTitle;
+
+  /// No description provided for @otpTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Entrez le code reçu'**
+  String get otpTitle;
+
+  /// No description provided for @otpSentTo.
+  ///
+  /// In fr, this message translates to:
+  /// **'Code envoyé au {phone}'**
+  String otpSentTo(String phone);
+
+  /// No description provided for @otpChangeNumber.
+  ///
+  /// In fr, this message translates to:
+  /// **'Modifier le numéro'**
+  String get otpChangeNumber;
+
+  /// No description provided for @otpResend.
+  ///
+  /// In fr, this message translates to:
+  /// **'Renvoyer le code'**
+  String get otpResend;
+
+  /// No description provided for @otpResendIn.
+  ///
+  /// In fr, this message translates to:
+  /// **'Renvoyer le code dans {seconds} s'**
+  String otpResendIn(int seconds);
+
+  /// No description provided for @forgotTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Mot de passe oublié'**
+  String get forgotTitle;
+
+  /// No description provided for @forgotBody.
+  ///
+  /// In fr, this message translates to:
+  /// **'Entrez votre adresse email : nous vous enverrons un lien pour choisir un nouveau mot de passe.'**
+  String get forgotBody;
+
+  /// No description provided for @forgotSend.
+  ///
+  /// In fr, this message translates to:
+  /// **'Envoyer le lien de réinitialisation'**
+  String get forgotSend;
+
+  /// No description provided for @forgotSentTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Vérifiez votre boîte mail'**
+  String get forgotSentTitle;
+
+  /// No description provided for @forgotSentBody.
+  ///
+  /// In fr, this message translates to:
+  /// **'Un lien de réinitialisation a été envoyé à {email}.'**
+  String forgotSentBody(String email);
+
+  /// No description provided for @forgotBack.
+  ///
+  /// In fr, this message translates to:
+  /// **'Retour à la connexion'**
+  String get forgotBack;
+
+  /// No description provided for @errPhoneInvalid.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ce numéro ne semble pas valide. Vérifiez l’indicatif et le numéro.'**
+  String get errPhoneInvalid;
+
+  /// No description provided for @errOtpWrong.
+  ///
+  /// In fr, this message translates to:
+  /// **'Code incorrect. Réessayez ou demandez un nouveau code.'**
+  String get errOtpWrong;
+
+  /// No description provided for @errEmailInvalid.
+  ///
+  /// In fr, this message translates to:
+  /// **'Cette adresse email n’est pas valide.'**
+  String get errEmailInvalid;
+
+  /// No description provided for @errPasswordShort.
+  ///
+  /// In fr, this message translates to:
+  /// **'Le mot de passe doit contenir au moins 8 caractères.'**
+  String get errPasswordShort;
+
+  /// No description provided for @errCredentials.
+  ///
+  /// In fr, this message translates to:
+  /// **'Email ou mot de passe incorrect.'**
+  String get errCredentials;
+
+  /// No description provided for @errAccountExists.
+  ///
+  /// In fr, this message translates to:
+  /// **'Un compte existe déjà avec ces informations. Voulez-vous vous connecter ?'**
+  String get errAccountExists;
+
+  /// No description provided for @errTooMany.
+  ///
+  /// In fr, this message translates to:
+  /// **'Trop de tentatives. Réessayez dans quelques minutes.'**
+  String get errTooMany;
+
+  /// No description provided for @errOffline.
+  ///
+  /// In fr, this message translates to:
+  /// **'Une connexion internet est nécessaire pour vous connecter la première fois.'**
+  String get errOffline;
+
+  /// No description provided for @errUnknown.
+  ///
+  /// In fr, this message translates to:
+  /// **'Une erreur est survenue. Réessayez.'**
+  String get errUnknown;
+
+  /// No description provided for @errNameShort.
+  ///
+  /// In fr, this message translates to:
+  /// **'Entrez votre nom.'**
+  String get errNameShort;
+
+  /// No description provided for @postAuthTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Compte prêt'**
+  String get postAuthTitle;
+
+  /// No description provided for @postAuthBody.
+  ///
+  /// In fr, this message translates to:
+  /// **'La configuration de votre atelier (nom, logo, adresse) arrive à l’étape suivante.'**
+  String get postAuthBody;
 }
 
 class _AppLocalizationsDelegate

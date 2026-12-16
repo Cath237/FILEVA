@@ -115,6 +115,8 @@ class _AuthScreenState extends ConsumerState<AuthScreen>
 
   void _handleFailure(AuthFailure f) {
     if (!mounted) return;
+    // Fenêtre Google fermée : l'utilisatrice a renoncé, aucun message.
+    if (f.type == AuthFailureType.cancelled) return;
     final l10n = AppLocalizations.of(context);
     final msg = authFailureMessage(l10n, f.type);
     HapticFeedback.mediumImpact();

@@ -105,5 +105,44 @@
   "errUnknown": "Something went wrong. Please try again.",
   "errNameShort": "Enter your name.",
   "postAuthTitle": "Account ready",
-  "postAuthBody": "Setting up your workshop (name, logo, address) comes in the next step."
+  "postAuthBody": "Setting up your workshop (name, logo, address) comes in the next step.",
+  "profileTitle": "Set up your workshop",
+  "profileSubtitle": "This information will appear on your receipts and documents. You can change it at any time.",
+  "profileLogoGallery": "Choose from gallery",
+  "profileLogoCamera": "Take a photo",
+  "profileLogoRemove": "Remove logo",
+  "profileLogoHint": "Workshop logo or photo",
+  "profileOwnerLabel": "Your name",
+  "profileWorkshopLabel": "Workshop name",
+  "profileWorkshopHint": "E.g. Awa Couture Workshop",
+  "profilePhoneLabel": "Business phone (optional)",
+  "profilePhoneHint": "+237 6 12 34 56 78",
+  "profileAddressLabel": "Workshop address (optional)",
+  "profileAddressHint": "Neighborhood, city",
+  "profileSave": "Save and continue",
+  "profileSaveEdit": "Save",
+  "errWorkshopNameShort": "Enter your workshop name.",
+  "errImagePick": "Couldn’t load the image. Please try again.",
+  "homeGreeting": "Hello, {name}",
+  "@homeGreeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeTabCalendar": "Calendar",
+  "homeTabMeasures": "Measures",
+  "homeTabDashboard": "Dashboard",
+  "homeTabSettings": "Settings",
+  "comingSoonBadge": "Coming soon",
+  "comingSoonCalendar": "Your orders, fittings and deliveries will appear here.",
+  "comingSoonMeasures": "Your custom measurement templates will appear here.",
+  "comingSoonDashboard": "Your statistics will appear here.",
+  "settingsMyProfile": "My profile",
+  "settingsEditProfile": "Edit profile",
+  "settingsSignOut": "Sign out",
+  "settingsSignOutTitle": "Sign out?",
+  "settingsSignOutBody": "You will need to sign in again to access your workshop.",
+  "cancel": "Cancel"
 }

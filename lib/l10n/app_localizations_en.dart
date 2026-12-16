@@ -278,4 +278,106 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get postAuthBody =>
       'Setting up your workshop (name, logo, address) comes in the next step.';
+
+  @override
+  String get profileTitle => 'Set up your workshop';
+
+  @override
+  String get profileSubtitle =>
+      'This information will appear on your receipts and documents. You can change it at any time.';
+
+  @override
+  String get profileLogoGallery => 'Choose from gallery';
+
+  @override
+  String get profileLogoCamera => 'Take a photo';
+
+  @override
+  String get profileLogoRemove => 'Remove logo';
+
+  @override
+  String get profileLogoHint => 'Workshop logo or photo';
+
+  @override
+  String get profileOwnerLabel => 'Your name';
+
+  @override
+  String get profileWorkshopLabel => 'Workshop name';
+
+  @override
+  String get profileWorkshopHint => 'E.g. Awa Couture Workshop';
+
+  @override
+  String get profilePhoneLabel => 'Business phone (optional)';
+
+  @override
+  String get profilePhoneHint => '+237 6 12 34 56 78';
+
+  @override
+  String get profileAddressLabel => 'Workshop address (optional)';
+
+  @override
+  String get profileAddressHint => 'Neighborhood, city';
+
+  @override
+  String get profileSave => 'Save and continue';
+
+  @override
+  String get profileSaveEdit => 'Save';
+
+  @override
+  String get errWorkshopNameShort => 'Enter your workshop name.';
+
+  @override
+  String get errImagePick => 'Couldn’t load the image. Please try again.';
+
+  @override
+  String homeGreeting(String name) {
+    return 'Hello, $name';
+  }
+
+  @override
+  String get homeTabCalendar => 'Calendar';
+
+  @override
+  String get homeTabMeasures => 'Measures';
+
+  @override
+  String get homeTabDashboard => 'Dashboard';
+
+  @override
+  String get homeTabSettings => 'Settings';
+
+  @override
+  String get comingSoonBadge => 'Coming soon';
+
+  @override
+  String get comingSoonCalendar =>
+      'Your orders, fittings and deliveries will appear here.';
+
+  @override
+  String get comingSoonMeasures =>
+      'Your custom measurement templates will appear here.';
+
+  @override
+  String get comingSoonDashboard => 'Your statistics will appear here.';
+
+  @override
+  String get settingsMyProfile => 'My profile';
+
+  @override
+  String get settingsEditProfile => 'Edit profile';
+
+  @override
+  String get settingsSignOut => 'Sign out';
+
+  @override
+  String get settingsSignOutTitle => 'Sign out?';
+
+  @override
+  String get settingsSignOutBody =>
+      'You will need to sign in again to access your workshop.';
+
+  @override
+  String get cancel => 'Cancel';
 }

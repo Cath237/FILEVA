@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "288679166688",
+    "project_id": "fileva-90e7b",
+    "storage_bucket": "fileva-90e7b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:288679166688:android:66d59b32e4d7ea42bb4685",
+        "android_client_info": {
+          "package_name": "com.fileva.fileva"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "288679166688-gevf47gnpfv4bft98sh36nh41pg04abd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fileva.fileva",
+            "certificate_hash": "6d43916452a0d6a2f4a16a1a6573ecc5f876523f"
+          }
+        },
+        {
+          "client_id": "288679166688-6v8k8fpp9tke4pu70pmr63ei6t9ajgb5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAt_9-5hEi79PjCv4j91u9iXk5gfHlzd-k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "288679166688-6v8k8fpp9tke4pu70pmr63ei6t9ajgb5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

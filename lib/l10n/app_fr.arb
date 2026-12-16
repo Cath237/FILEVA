@@ -105,5 +105,44 @@
   "errUnknown": "Une erreur est survenue. Réessayez.",
   "errNameShort": "Entrez votre nom.",
   "postAuthTitle": "Compte prêt",
-  "postAuthBody": "La configuration de votre atelier (nom, logo, adresse) arrive à l’étape suivante."
+  "postAuthBody": "La configuration de votre atelier (nom, logo, adresse) arrive à l’étape suivante.",
+  "profileTitle": "Configurez votre atelier",
+  "profileSubtitle": "Ces informations apparaîtront sur vos reçus et vos documents. Vous pourrez les modifier à tout moment.",
+  "profileLogoGallery": "Choisir dans la galerie",
+  "profileLogoCamera": "Prendre une photo",
+  "profileLogoRemove": "Retirer le logo",
+  "profileLogoHint": "Logo ou photo de l’atelier",
+  "profileOwnerLabel": "Votre nom",
+  "profileWorkshopLabel": "Nom de l’atelier",
+  "profileWorkshopHint": "Ex. : Atelier Awa Couture",
+  "profilePhoneLabel": "Téléphone professionnel (facultatif)",
+  "profilePhoneHint": "+237 6 12 34 56 78",
+  "profileAddressLabel": "Adresse de l’atelier (facultatif)",
+  "profileAddressHint": "Quartier, ville",
+  "profileSave": "Enregistrer et continuer",
+  "profileSaveEdit": "Enregistrer",
+  "errWorkshopNameShort": "Entrez le nom de votre atelier.",
+  "errImagePick": "Impossible de charger l’image. Réessayez.",
+  "homeGreeting": "Bonjour, {name}",
+  "@homeGreeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeTabCalendar": "Calendrier",
+  "homeTabMeasures": "Mesures",
+  "homeTabDashboard": "Tableau de bord",
+  "homeTabSettings": "Paramètres",
+  "comingSoonBadge": "Bientôt disponible",
+  "comingSoonCalendar": "Vos commandes, essayages et livraisons apparaîtront ici.",
+  "comingSoonMeasures": "Vos gabarits de mesures personnalisés apparaîtront ici.",
+  "comingSoonDashboard": "Vos statistiques apparaîtront ici.",
+  "settingsMyProfile": "Mon profil",
+  "settingsEditProfile": "Modifier le profil",
+  "settingsSignOut": "Se déconnecter",
+  "settingsSignOutTitle": "Se déconnecter ?",
+  "settingsSignOutBody": "Vous devrez vous reconnecter pour accéder à votre atelier.",
+  "cancel": "Annuler"
 }

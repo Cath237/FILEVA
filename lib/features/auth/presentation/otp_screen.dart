@@ -48,6 +48,8 @@ class _OtpScreenState extends ConsumerState<OtpScreen>
 
   late String _verificationId = widget.verificationId;
   Timer? _timer;
+  StreamSubscription<bool>? _authSub;
+  bool _navigated = false;
   int _seconds = 60;
   bool _error = false;
   bool _loading = false;
@@ -56,6 +58,10 @@ class _OtpScreenState extends ConsumerState<OtpScreen>
   void initState() {
     super.initState();
     _startTimer();
+    // Android peut détecter le SMS et connecter tout seul.
+    _authSub = ref.read(authRepositoryProvider).authStateChanges().listen((signedIn) {
+      if (signedIn) _goHome();
+    });
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (mounted) _focus.requestFocus();
     });
@@ -64,6 +70,7 @@ class _OtpScreenState extends ConsumerState<OtpScreen>
   @override
   void dispose() {
     _timer?.cancel();
+    _authSub?.cancel();
     _shake.dispose();
     _code.dispose();
     _focus.dispose();
@@ -84,6 +91,15 @@ class _OtpScreenState extends ConsumerState<OtpScreen>
     });
   }
 
+  void _goHome() {
+    if (_navigated || !mounted) return;
+    _navigated = true;
+    Navigator.of(context).pushAndRemoveUntil<void>(
+      ThreadPageRoute<void>(page: const PostAuthScreen()),
+      (_) => false,
+    );
+  }
+
   Future<void> _verify() async {
     if (_loading) return;
     setState(() {
@@ -96,11 +112,7 @@ class _OtpScreenState extends ConsumerState<OtpScreen>
             _code.text,
             displayName: widget.displayName,
           );
-      if (!mounted) return;
-      await Navigator.of(context).pushAndRemoveUntil<void>(
-        ThreadPageRoute<void>(page: const PostAuthScreen()),
-        (_) => false,
-      );
+      _goHome();
     } on AuthFailure catch (f) {
       if (!mounted) return;
       HapticFeedback.heavyImpact();

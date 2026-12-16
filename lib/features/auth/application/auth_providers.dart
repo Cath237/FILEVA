@@ -1,12 +1,14 @@
 import 'package:connectivity_plus/connectivity_plus.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import 'package:fileva/core/config/dev_flags.dart';
 import 'package:fileva/features/auth/data/fake_auth_repository.dart';
+import 'package:fileva/features/auth/data/firebase_auth_repository.dart';
 import 'package:fileva/features/auth/domain/auth_repository.dart';
 
-/// Implémentation simulée pour l'instant ; Firebase la remplacera ici.
+/// Authentification réelle (Firebase), ou simulée si kUseFakeAuth = true.
 final authRepositoryProvider = Provider<AuthRepository>(
-  (ref) => const FakeAuthRepository(),
+  (ref) => kUseFakeAuth ? const FakeAuthRepository() : FirebaseAuthRepository(),
 );
 
 /// true quand l'appareil a un réseau (Wi-Fi ou données mobiles).

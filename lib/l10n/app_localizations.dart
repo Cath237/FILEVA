@@ -607,6 +607,198 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'La configuration de votre atelier (nom, logo, adresse) arrive à l’étape suivante.'**
   String get postAuthBody;
+
+  /// No description provided for @profileTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Configurez votre atelier'**
+  String get profileTitle;
+
+  /// No description provided for @profileSubtitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ces informations apparaîtront sur vos reçus et vos documents. Vous pourrez les modifier à tout moment.'**
+  String get profileSubtitle;
+
+  /// No description provided for @profileLogoGallery.
+  ///
+  /// In fr, this message translates to:
+  /// **'Choisir dans la galerie'**
+  String get profileLogoGallery;
+
+  /// No description provided for @profileLogoCamera.
+  ///
+  /// In fr, this message translates to:
+  /// **'Prendre une photo'**
+  String get profileLogoCamera;
+
+  /// No description provided for @profileLogoRemove.
+  ///
+  /// In fr, this message translates to:
+  /// **'Retirer le logo'**
+  String get profileLogoRemove;
+
+  /// No description provided for @profileLogoHint.
+  ///
+  /// In fr, this message translates to:
+  /// **'Logo ou photo de l’atelier'**
+  String get profileLogoHint;
+
+  /// No description provided for @profileOwnerLabel.
+  ///
+  /// In fr, this message translates to:
+  /// **'Votre nom'**
+  String get profileOwnerLabel;
+
+  /// No description provided for @profileWorkshopLabel.
+  ///
+  /// In fr, this message translates to:
+  /// **'Nom de l’atelier'**
+  String get profileWorkshopLabel;
+
+  /// No description provided for @profileWorkshopHint.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ex. : Atelier Awa Couture'**
+  String get profileWorkshopHint;
+
+  /// No description provided for @profilePhoneLabel.
+  ///
+  /// In fr, this message translates to:
+  /// **'Téléphone professionnel (facultatif)'**
+  String get profilePhoneLabel;
+
+  /// No description provided for @profilePhoneHint.
+  ///
+  /// In fr, this message translates to:
+  /// **'+237 6 12 34 56 78'**
+  String get profilePhoneHint;
+
+  /// No description provided for @profileAddressLabel.
+  ///
+  /// In fr, this message translates to:
+  /// **'Adresse de l’atelier (facultatif)'**
+  String get profileAddressLabel;
+
+  /// No description provided for @profileAddressHint.
+  ///
+  /// In fr, this message translates to:
+  /// **'Quartier, ville'**
+  String get profileAddressHint;
+
+  /// No description provided for @profileSave.
+  ///
+  /// In fr, this message translates to:
+  /// **'Enregistrer et continuer'**
+  String get profileSave;
+
+  /// No description provided for @profileSaveEdit.
+  ///
+  /// In fr, this message translates to:
+  /// **'Enregistrer'**
+  String get profileSaveEdit;
+
+  /// No description provided for @errWorkshopNameShort.
+  ///
+  /// In fr, this message translates to:
+  /// **'Entrez le nom de votre atelier.'**
+  String get errWorkshopNameShort;
+
+  /// No description provided for @errImagePick.
+  ///
+  /// In fr, this message translates to:
+  /// **'Impossible de charger l’image. Réessayez.'**
+  String get errImagePick;
+
+  /// No description provided for @homeGreeting.
+  ///
+  /// In fr, this message translates to:
+  /// **'Bonjour, {name}'**
+  String homeGreeting(String name);
+
+  /// No description provided for @homeTabCalendar.
+  ///
+  /// In fr, this message translates to:
+  /// **'Calendrier'**
+  String get homeTabCalendar;
+
+  /// No description provided for @homeTabMeasures.
+  ///
+  /// In fr, this message translates to:
+  /// **'Mesures'**
+  String get homeTabMeasures;
+
+  /// No description provided for @homeTabDashboard.
+  ///
+  /// In fr, this message translates to:
+  /// **'Tableau de bord'**
+  String get homeTabDashboard;
+
+  /// No description provided for @homeTabSettings.
+  ///
+  /// In fr, this message translates to:
+  /// **'Paramètres'**
+  String get homeTabSettings;
+
+  /// No description provided for @comingSoonBadge.
+  ///
+  /// In fr, this message translates to:
+  /// **'Bientôt disponible'**
+  String get comingSoonBadge;
+
+  /// No description provided for @comingSoonCalendar.
+  ///
+  /// In fr, this message translates to:
+  /// **'Vos commandes, essayages et livraisons apparaîtront ici.'**
+  String get comingSoonCalendar;
+
+  /// No description provided for @comingSoonMeasures.
+  ///
+  /// In fr, this message translates to:
+  /// **'Vos gabarits de mesures personnalisés apparaîtront ici.'**
+  String get comingSoonMeasures;
+
+  /// No description provided for @comingSoonDashboard.
+  ///
+  /// In fr, this message translates to:
+  /// **'Vos statistiques apparaîtront ici.'**
+  String get comingSoonDashboard;
+
+  /// No description provided for @settingsMyProfile.
+  ///
+  /// In fr, this message translates to:
+  /// **'Mon profil'**
+  String get settingsMyProfile;
+
+  /// No description provided for @settingsEditProfile.
+  ///
+  /// In fr, this message translates to:
+  /// **'Modifier le profil'**
+  String get settingsEditProfile;
+
+  /// No description provided for @settingsSignOut.
+  ///
+  /// In fr, this message translates to:
+  /// **'Se déconnecter'**
+  String get settingsSignOut;
+
+  /// No description provided for @settingsSignOutTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Se déconnecter ?'**
+  String get settingsSignOutTitle;
+
+  /// No description provided for @settingsSignOutBody.
+  ///
+  /// In fr, this message translates to:
+  /// **'Vous devrez vous reconnecter pour accéder à votre atelier.'**
+  String get settingsSignOutBody;
+
+  /// No description provided for @cancel.
+  ///
+  /// In fr, this message translates to:
+  /// **'Annuler'**
+  String get cancel;
 }
 
 class _AppLocalizationsDelegate

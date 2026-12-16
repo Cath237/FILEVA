@@ -55,4 +55,14 @@ class FakeAuthRepository implements AuthRepository {
 
   @override
   Future<void> sendPasswordReset(String email) => _wait();
+
+  @override
+  AuthUser? get currentUser =>
+      const AuthUser(uid: 'fake-uid', displayName: 'Utilisatrice test');
+
+  @override
+  Future<void> signOut() async {}
+
+  @override
+  Stream<bool> authStateChanges() => const Stream<bool>.empty();
 }

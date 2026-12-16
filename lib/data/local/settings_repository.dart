@@ -6,6 +6,9 @@ class SettingsKeys {
 
   /// 'true' quand l'utilisatrice a terminé les 3 pages d'accueil.
   static const onboardingDone = 'onboarding_done';
+
+  /// Identifiant unique de cet appareil (généré une fois).
+  static const deviceId = 'device_id';
 }
 
 /// Lecture / écriture des préférences locales dans SQLite.

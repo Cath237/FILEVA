@@ -20,6 +20,8 @@ String authFailureMessage(AppLocalizations l10n, AuthFailureType type) {
       return l10n.errTooMany;
     case AuthFailureType.offline:
       return l10n.errOffline;
+    case AuthFailureType.cancelled:
+      return '';
     case AuthFailureType.unknown:
       return l10n.errUnknown;
   }

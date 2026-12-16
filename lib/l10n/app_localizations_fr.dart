@@ -280,4 +280,106 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get postAuthBody =>
       'La configuration de votre atelier (nom, logo, adresse) arrive à l’étape suivante.';
+
+  @override
+  String get profileTitle => 'Configurez votre atelier';
+
+  @override
+  String get profileSubtitle =>
+      'Ces informations apparaîtront sur vos reçus et vos documents. Vous pourrez les modifier à tout moment.';
+
+  @override
+  String get profileLogoGallery => 'Choisir dans la galerie';
+
+  @override
+  String get profileLogoCamera => 'Prendre une photo';
+
+  @override
+  String get profileLogoRemove => 'Retirer le logo';
+
+  @override
+  String get profileLogoHint => 'Logo ou photo de l’atelier';
+
+  @override
+  String get profileOwnerLabel => 'Votre nom';
+
+  @override
+  String get profileWorkshopLabel => 'Nom de l’atelier';
+
+  @override
+  String get profileWorkshopHint => 'Ex. : Atelier Awa Couture';
+
+  @override
+  String get profilePhoneLabel => 'Téléphone professionnel (facultatif)';
+
+  @override
+  String get profilePhoneHint => '+237 6 12 34 56 78';
+
+  @override
+  String get profileAddressLabel => 'Adresse de l’atelier (facultatif)';
+
+  @override
+  String get profileAddressHint => 'Quartier, ville';
+
+  @override
+  String get profileSave => 'Enregistrer et continuer';
+
+  @override
+  String get profileSaveEdit => 'Enregistrer';
+
+  @override
+  String get errWorkshopNameShort => 'Entrez le nom de votre atelier.';
+
+  @override
+  String get errImagePick => 'Impossible de charger l’image. Réessayez.';
+
+  @override
+  String homeGreeting(String name) {
+    return 'Bonjour, $name';
+  }
+
+  @override
+  String get homeTabCalendar => 'Calendrier';
+
+  @override
+  String get homeTabMeasures => 'Mesures';
+
+  @override
+  String get homeTabDashboard => 'Tableau de bord';
+
+  @override
+  String get homeTabSettings => 'Paramètres';
+
+  @override
+  String get comingSoonBadge => 'Bientôt disponible';
+
+  @override
+  String get comingSoonCalendar =>
+      'Vos commandes, essayages et livraisons apparaîtront ici.';
+
+  @override
+  String get comingSoonMeasures =>
+      'Vos gabarits de mesures personnalisés apparaîtront ici.';
+
+  @override
+  String get comingSoonDashboard => 'Vos statistiques apparaîtront ici.';
+
+  @override
+  String get settingsMyProfile => 'Mon profil';
+
+  @override
+  String get settingsEditProfile => 'Modifier le profil';
+
+  @override
+  String get settingsSignOut => 'Se déconnecter';
+
+  @override
+  String get settingsSignOutTitle => 'Se déconnecter ?';
+
+  @override
+  String get settingsSignOutBody =>
+      'Vous devrez vous reconnecter pour accéder à votre atelier.';
+
+  @override
+  String get cancel => 'Annuler';
 }

@@ -382,4 +382,70 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get cancel => 'Annuler';
+
+  @override
+  String get headerOnline => 'En ligne';
+
+  @override
+  String get headerOffline => 'Hors ligne';
+
+  @override
+  String get monthNames =>
+      'janvier,février,mars,avril,mai,juin,juillet,août,septembre,octobre,novembre,décembre';
+
+  @override
+  String get weekdayNamesLong =>
+      'Lundi,Mardi,Mercredi,Jeudi,Vendredi,Samedi,Dimanche';
+
+  @override
+  String dateFormatLong(String weekday, int day, String month, int year) {
+    return '$weekday $day $month $year';
+  }
+
+  @override
+  String get eventTypeOrder => 'Commande';
+
+  @override
+  String get eventTypeFitting => 'Essayage';
+
+  @override
+  String get eventTypeDelivery => 'Livraison';
+
+  @override
+  String get calStatToday => 'Aujourd’hui';
+
+  @override
+  String get calStatWeek => 'Cette semaine';
+
+  @override
+  String get calStatDeliveries => 'À livrer';
+
+  @override
+  String calEventsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count événements',
+      one: '1 événement',
+      zero: 'Aucun événement',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get calNoEvents => 'Aucun événement ce jour';
+
+  @override
+  String get calNoEventsHint =>
+      'Touchez « Nouvelle commande » pour planifier une commande, un essayage ou une livraison.';
+
+  @override
+  String get calNewOrder => 'Nouvelle commande';
+
+  @override
+  String get calSoon => 'La création de commandes arrive bientôt.';
+
+  @override
+  String get calDemoBadge =>
+      'Données d’exemple : vos vraies commandes apparaîtront ici.';
 }

@@ -799,6 +799,108 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Annuler'**
   String get cancel;
+
+  /// No description provided for @headerOnline.
+  ///
+  /// In fr, this message translates to:
+  /// **'En ligne'**
+  String get headerOnline;
+
+  /// No description provided for @headerOffline.
+  ///
+  /// In fr, this message translates to:
+  /// **'Hors ligne'**
+  String get headerOffline;
+
+  /// No description provided for @monthNames.
+  ///
+  /// In fr, this message translates to:
+  /// **'janvier,février,mars,avril,mai,juin,juillet,août,septembre,octobre,novembre,décembre'**
+  String get monthNames;
+
+  /// No description provided for @weekdayNamesLong.
+  ///
+  /// In fr, this message translates to:
+  /// **'Lundi,Mardi,Mercredi,Jeudi,Vendredi,Samedi,Dimanche'**
+  String get weekdayNamesLong;
+
+  /// No description provided for @dateFormatLong.
+  ///
+  /// In fr, this message translates to:
+  /// **'{weekday} {day} {month} {year}'**
+  String dateFormatLong(String weekday, int day, String month, int year);
+
+  /// No description provided for @eventTypeOrder.
+  ///
+  /// In fr, this message translates to:
+  /// **'Commande'**
+  String get eventTypeOrder;
+
+  /// No description provided for @eventTypeFitting.
+  ///
+  /// In fr, this message translates to:
+  /// **'Essayage'**
+  String get eventTypeFitting;
+
+  /// No description provided for @eventTypeDelivery.
+  ///
+  /// In fr, this message translates to:
+  /// **'Livraison'**
+  String get eventTypeDelivery;
+
+  /// No description provided for @calStatToday.
+  ///
+  /// In fr, this message translates to:
+  /// **'Aujourd’hui'**
+  String get calStatToday;
+
+  /// No description provided for @calStatWeek.
+  ///
+  /// In fr, this message translates to:
+  /// **'Cette semaine'**
+  String get calStatWeek;
+
+  /// No description provided for @calStatDeliveries.
+  ///
+  /// In fr, this message translates to:
+  /// **'À livrer'**
+  String get calStatDeliveries;
+
+  /// No description provided for @calEventsCount.
+  ///
+  /// In fr, this message translates to:
+  /// **'{count, plural, =0{Aucun événement} =1{1 événement} other{{count} événements}}'**
+  String calEventsCount(int count);
+
+  /// No description provided for @calNoEvents.
+  ///
+  /// In fr, this message translates to:
+  /// **'Aucun événement ce jour'**
+  String get calNoEvents;
+
+  /// No description provided for @calNoEventsHint.
+  ///
+  /// In fr, this message translates to:
+  /// **'Touchez « Nouvelle commande » pour planifier une commande, un essayage ou une livraison.'**
+  String get calNoEventsHint;
+
+  /// No description provided for @calNewOrder.
+  ///
+  /// In fr, this message translates to:
+  /// **'Nouvelle commande'**
+  String get calNewOrder;
+
+  /// No description provided for @calSoon.
+  ///
+  /// In fr, this message translates to:
+  /// **'La création de commandes arrive bientôt.'**
+  String get calSoon;
+
+  /// No description provided for @calDemoBadge.
+  ///
+  /// In fr, this message translates to:
+  /// **'Données d’exemple : vos vraies commandes apparaîtront ici.'**
+  String get calDemoBadge;
 }
 
 class _AppLocalizationsDelegate

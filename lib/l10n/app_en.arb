@@ -144,5 +144,22 @@
   "settingsSignOut": "Sign out",
   "settingsSignOutTitle": "Sign out?",
   "settingsSignOutBody": "You will need to sign in again to access your workshop.",
-  "cancel": "Cancel"
+  "cancel": "Cancel",
+  "headerOnline": "Online",
+  "headerOffline": "Offline",
+  "monthNames": "january,february,march,april,may,june,july,august,september,october,november,december",
+  "weekdayNamesLong": "Monday,Tuesday,Wednesday,Thursday,Friday,Saturday,Sunday",
+  "dateFormatLong": "{weekday}, {month} {day}, {year}",
+  "eventTypeOrder": "Order",
+  "eventTypeFitting": "Fitting",
+  "eventTypeDelivery": "Delivery",
+  "calStatToday": "Today",
+  "calStatWeek": "This week",
+  "calStatDeliveries": "To deliver",
+  "calEventsCount": "{count, plural, =0{No events} =1{1 event} other{{count} events}}",
+  "calNoEvents": "No events this day",
+  "calNoEventsHint": "Tap “New order” to plan an order, a fitting or a delivery.",
+  "calNewOrder": "New order",
+  "calSoon": "Order creation is coming soon.",
+  "calDemoBadge": "Sample data: your real orders will appear here."
 }

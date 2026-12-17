@@ -1,5 +1,3 @@
-import 'dart:io';
-
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -9,6 +7,9 @@ import 'package:fileva/data/local/app_database.dart';
 import 'package:fileva/features/auth/application/auth_providers.dart';
 import 'package:fileva/features/auth/domain/auth_repository.dart';
 import 'package:fileva/features/auth/presentation/auth_screen.dart';
+import 'package:fileva/features/calendar/presentation/calendar_tab.dart';
+import 'package:fileva/features/home/presentation/widgets/home_header.dart';
+import 'package:fileva/features/home/presentation/widgets/profile_avatar.dart';
 import 'package:fileva/features/onboarding/presentation/widgets/onboarding_common.dart';
 import 'package:fileva/features/profile/application/profile_providers.dart';
 import 'package:fileva/features/profile/presentation/profile_setup_screen.dart';
@@ -37,12 +38,7 @@ class _HomeShellState extends ConsumerState<HomeShell> {
     final profile = ref.watch(profileProvider(widget.user.uid)).value;
 
     final tabs = <Widget>[
-      _ComingSoonTab(
-        icon: Icons.calendar_month_rounded,
-        title: l10n.homeTabCalendar,
-        body: l10n.comingSoonCalendar,
-        badge: l10n.comingSoonBadge,
-      ),
+      const CalendarTab(),
       _ComingSoonTab(
         icon: Icons.straighten_rounded,
         title: l10n.homeTabMeasures,
@@ -62,7 +58,7 @@ class _HomeShellState extends ConsumerState<HomeShell> {
       backgroundColor: Ob.cream,
       body: Column(
         children: [
-          _HomeHeader(profile: profile, fallbackName: widget.user.displayName),
+          HomeHeader(profile: profile, fallbackName: widget.user.displayName),
           Expanded(
             child: AnimatedSwitcher(
               duration: const Duration(milliseconds: 250),
@@ -96,88 +92,6 @@ class _HomeShellState extends ConsumerState<HomeShell> {
             icon: const Icon(Icons.settings_outlined),
             selectedIcon: const Icon(Icons.settings_rounded, color: Ob.brownDeep),
             label: l10n.homeTabSettings,
-          ),
-        ],
-      ),
-    );
-  }
-}
-
-/// Avatar rond : logo de l'atelier, ou pictogramme par défaut.
-class _Avatar extends StatelessWidget {
-  const _Avatar({required this.path, required this.size});
-
-  final String? path;
-  final double size;
-
-  @override
-  Widget build(BuildContext context) {
-    final hasFile = path != null && File(path!).existsSync();
-    return Container(
-      width: size,
-      height: size,
-      decoration: BoxDecoration(
-        shape: BoxShape.circle,
-        border: Border.all(color: Ob.gold, width: 2),
-      ),
-      child: ClipOval(
-        child: hasFile
-            ? Image.file(File(path!), fit: BoxFit.cover)
-            : ColoredBox(
-                color: Ob.peach,
-                child: Icon(Icons.storefront_rounded, size: size * 0.5, color: Ob.brown),
-              ),
-      ),
-    );
-  }
-}
-
-class _HomeHeader extends StatelessWidget {
-  const _HomeHeader({required this.profile, required this.fallbackName});
-
-  final Profile? profile;
-  final String? fallbackName;
-
-  @override
-  Widget build(BuildContext context) {
-    final l10n = AppLocalizations.of(context);
-    final top = MediaQuery.paddingOf(context).top;
-    final owner = profile?.ownerName ?? fallbackName ?? '';
-    final workshop = profile?.workshopName ?? '';
-
-    return Container(
-      padding: EdgeInsets.fromLTRB(20, top + 14, 20, 18),
-      decoration: const BoxDecoration(
-        gradient: LinearGradient(
-          begin: Alignment.topCenter,
-          end: Alignment.bottomCenter,
-          colors: [Ob.brownDeep, Ob.brown],
-        ),
-        borderRadius: BorderRadius.vertical(bottom: Radius.circular(28)),
-      ),
-      child: Row(
-        children: [
-          _Avatar(path: profile?.logoLocalPath, size: 54),
-          const SizedBox(width: 14),
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  l10n.homeGreeting(owner.split(' ').first),
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: Ob.title(20, color: Ob.cream),
-                ),
-                if (workshop.isNotEmpty)
-                  Text(
-                    workshop,
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    style: Ob.body(14, weight: FontWeight.w700, color: Ob.goldLight),
-                  ),
-              ],
-            ),
           ),
         ],
       ),
@@ -303,7 +217,7 @@ class _SettingsTab extends ConsumerWidget {
             children: [
               Row(
                 children: [
-                  _Avatar(path: p?.logoLocalPath, size: 64),
+                  ProfileAvatar(path: p?.logoLocalPath, size: 64),
                   const SizedBox(width: 14),
                   Expanded(
                     child: Column(

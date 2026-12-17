@@ -380,4 +380,69 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get cancel => 'Cancel';
+
+  @override
+  String get headerOnline => 'Online';
+
+  @override
+  String get headerOffline => 'Offline';
+
+  @override
+  String get monthNames =>
+      'january,february,march,april,may,june,july,august,september,october,november,december';
+
+  @override
+  String get weekdayNamesLong =>
+      'Monday,Tuesday,Wednesday,Thursday,Friday,Saturday,Sunday';
+
+  @override
+  String dateFormatLong(String weekday, int day, String month, int year) {
+    return '$weekday, $month $day, $year';
+  }
+
+  @override
+  String get eventTypeOrder => 'Order';
+
+  @override
+  String get eventTypeFitting => 'Fitting';
+
+  @override
+  String get eventTypeDelivery => 'Delivery';
+
+  @override
+  String get calStatToday => 'Today';
+
+  @override
+  String get calStatWeek => 'This week';
+
+  @override
+  String get calStatDeliveries => 'To deliver';
+
+  @override
+  String calEventsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count events',
+      one: '1 event',
+      zero: 'No events',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get calNoEvents => 'No events this day';
+
+  @override
+  String get calNoEventsHint =>
+      'Tap “New order” to plan an order, a fitting or a delivery.';
+
+  @override
+  String get calNewOrder => 'New order';
+
+  @override
+  String get calSoon => 'Order creation is coming soon.';
+
+  @override
+  String get calDemoBadge => 'Sample data: your real orders will appear here.';
 }

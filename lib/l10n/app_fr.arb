@@ -144,5 +144,45 @@
   "settingsSignOut": "Se déconnecter",
   "settingsSignOutTitle": "Se déconnecter ?",
   "settingsSignOutBody": "Vous devrez vous reconnecter pour accéder à votre atelier.",
-  "cancel": "Annuler"
+  "cancel": "Annuler",
+  "headerOnline": "En ligne",
+  "headerOffline": "Hors ligne",
+  "monthNames": "janvier,février,mars,avril,mai,juin,juillet,août,septembre,octobre,novembre,décembre",
+  "weekdayNamesLong": "Lundi,Mardi,Mercredi,Jeudi,Vendredi,Samedi,Dimanche",
+  "dateFormatLong": "{weekday} {day} {month} {year}",
+  "@dateFormatLong": {
+    "placeholders": {
+      "weekday": {
+        "type": "String"
+      },
+      "day": {
+        "type": "int"
+      },
+      "month": {
+        "type": "String"
+      },
+      "year": {
+        "type": "int"
+      }
+    }
+  },
+  "eventTypeOrder": "Commande",
+  "eventTypeFitting": "Essayage",
+  "eventTypeDelivery": "Livraison",
+  "calStatToday": "Aujourd’hui",
+  "calStatWeek": "Cette semaine",
+  "calStatDeliveries": "À livrer",
+  "calEventsCount": "{count, plural, =0{Aucun événement} =1{1 événement} other{{count} événements}}",
+  "@calEventsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "calNoEvents": "Aucun événement ce jour",
+  "calNoEventsHint": "Touchez « Nouvelle commande » pour planifier une commande, un essayage ou une livraison.",
+  "calNewOrder": "Nouvelle commande",
+  "calSoon": "La création de commandes arrive bientôt.",
+  "calDemoBadge": "Données d’exemple : vos vraies commandes apparaîtront ici."
 }

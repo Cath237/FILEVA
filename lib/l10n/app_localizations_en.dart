@@ -445,4 +445,318 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get calDemoBadge => 'Sample data: your real orders will appear here.';
+
+  @override
+  String get measuresTitle => 'Your measurement templates';
+
+  @override
+  String get measuresSubtitle =>
+      'Create your own fields, with your own words, abbreviations and symbols.';
+
+  @override
+  String get catWomen => 'Women';
+
+  @override
+  String get catMen => 'Men';
+
+  @override
+  String get catChild => 'Children';
+
+  @override
+  String get childBoy => 'Boy';
+
+  @override
+  String get childGirl => 'Girl';
+
+  @override
+  String fieldsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count fields',
+      one: '1 field',
+      zero: 'No fields',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get typeOther => 'Other';
+
+  @override
+  String get addType => 'Add a type';
+
+  @override
+  String get newTypeTitle => 'New garment type';
+
+  @override
+  String get newTypeName => 'Garment name';
+
+  @override
+  String get newTypeHint => 'E.g. Wrapper, Suit…';
+
+  @override
+  String get garmentDress => 'Dress';
+
+  @override
+  String get garmentSkirt => 'Skirt';
+
+  @override
+  String get garmentPants => 'Trousers';
+
+  @override
+  String get garmentShorts => 'Shorts';
+
+  @override
+  String get garmentShirt => 'Shirt';
+
+  @override
+  String get garmentKaba => 'Kaba';
+
+  @override
+  String get garmentGang => 'Gang';
+
+  @override
+  String get garmentBoubou => 'Boubou';
+
+  @override
+  String get garmentJacket => 'Jacket';
+
+  @override
+  String get seedFieldsDress =>
+      'Back width|BW|↔;Bust|BU|○;Waist|WA|○;Hips|HI|○;Dress length|DL|↕';
+
+  @override
+  String get seedFieldsPants => 'Waist|WA|○;Hips|HI|○;Inseam|IN|↕;Length|L|↕';
+
+  @override
+  String get seedFieldsShirt =>
+      'Back width|BW|↔;Bust|BU|○;Length|L|↕;Sleeve|SL|↕';
+
+  @override
+  String get seedFieldsBoubou =>
+      'Length|L|↕;Shoulder|SH|↔;Sleeve|SL|↕;Bust|BU|○';
+
+  @override
+  String get templateDefaultName => 'Standard';
+
+  @override
+  String get templateNew => 'New template';
+
+  @override
+  String get templateDuplicate => 'Duplicate';
+
+  @override
+  String get templateRename => 'Rename';
+
+  @override
+  String get templateDelete => 'Delete';
+
+  @override
+  String templateCopyName(String name) {
+    return '$name (copy)';
+  }
+
+  @override
+  String get templateNameLabel => 'Template name';
+
+  @override
+  String get templateUnit => 'Unit';
+
+  @override
+  String get unitCm => 'cm';
+
+  @override
+  String get unitIn => 'inches';
+
+  @override
+  String get templateReusable => 'Reusable template';
+
+  @override
+  String get templateNoteAdd => 'Add a note';
+
+  @override
+  String get templateNoteLabel => 'Template note';
+
+  @override
+  String get templateSchema => 'Explanatory diagram';
+
+  @override
+  String get templateSchemaSoon =>
+      'Coming soon: add a small diagram to remember where to measure.';
+
+  @override
+  String get fieldAdd => 'Add a field';
+
+  @override
+  String get fieldEditTitle => 'Measurement field';
+
+  @override
+  String get fieldLabel => 'Label';
+
+  @override
+  String get fieldLabelHint => 'E.g. Back width';
+
+  @override
+  String get fieldAbbr => 'Abbreviation (optional)';
+
+  @override
+  String get fieldAbbrHint => 'E.g. BW';
+
+  @override
+  String get fieldSymbol => 'Symbol (optional)';
+
+  @override
+  String get fieldNote => 'Note (optional)';
+
+  @override
+  String get fieldNoteHint => 'E.g. shoulder to shoulder';
+
+  @override
+  String get fieldSave => 'Save';
+
+  @override
+  String get fieldDeleted => 'Field deleted';
+
+  @override
+  String get undo => 'Undo';
+
+  @override
+  String get fieldsEmptyTitle => 'No fields yet';
+
+  @override
+  String get fieldsEmptyBody =>
+      'Add the measurements you take, in your own words.';
+
+  @override
+  String get measuresDemo => 'Starter examples: edit or delete them freely.';
+
+  @override
+  String get reorderHint => 'Hold the handle and drag to reorder.';
+
+  @override
+  String get errFieldLabel => 'Give this field a name.';
+
+  @override
+  String get orderNewTitle => 'New order';
+
+  @override
+  String get orderSecClient => 'Client';
+
+  @override
+  String get orderSecGarment => 'Garment';
+
+  @override
+  String get orderSecPhotos => 'Reference photos';
+
+  @override
+  String get orderSecMeasures => 'Measurements';
+
+  @override
+  String get orderSecDates => 'Appointments';
+
+  @override
+  String get orderSecPayment => 'Payment';
+
+  @override
+  String get orderSecStatus => 'Status';
+
+  @override
+  String get orderSecNotes => 'Notes';
+
+  @override
+  String get orderClientName => 'Client name';
+
+  @override
+  String get orderClientNameHint => 'E.g. Mrs. Assatou';
+
+  @override
+  String get orderClientPhone => 'Client phone';
+
+  @override
+  String get orderCall => 'Call';
+
+  @override
+  String get orderWhatsapp => 'WhatsApp';
+
+  @override
+  String get orderPickExisting => 'Pick an existing client';
+
+  @override
+  String get orderNoMeasuresHint =>
+      'No fields defined for this garment. Create them in the Measures tab.';
+
+  @override
+  String get orderChooseGarment =>
+      'Choose a garment type to show its measurement template.';
+
+  @override
+  String get orderAddPhoto => 'Add';
+
+  @override
+  String get orderDeliveryDate => 'Delivery date';
+
+  @override
+  String get orderPickDate => 'Pick a date';
+
+  @override
+  String get orderFittings => 'Fittings';
+
+  @override
+  String get orderAddFitting => 'Add a fitting';
+
+  @override
+  String get orderOrderDate => 'Order received on';
+
+  @override
+  String get orderTotal => 'Total amount';
+
+  @override
+  String get orderAdvances => 'Advances paid';
+
+  @override
+  String get orderAddAdvance => 'Add an advance';
+
+  @override
+  String get orderAdvanceAmount => 'Advance amount';
+
+  @override
+  String get orderRemaining => 'Balance due';
+
+  @override
+  String get orderPaidInFull => 'Paid in full';
+
+  @override
+  String get currencyFcfa => 'CFA F';
+
+  @override
+  String get statusPending => 'Pending';
+
+  @override
+  String get statusInProgress => 'In progress';
+
+  @override
+  String get statusFitting => 'Fitting';
+
+  @override
+  String get statusReady => 'Ready';
+
+  @override
+  String get statusDelivered => 'Delivered';
+
+  @override
+  String get statusCancelled => 'Cancelled';
+
+  @override
+  String get orderNotesHint => 'Details, client preferences…';
+
+  @override
+  String get orderSave => 'Save order';
+
+  @override
+  String get orderSavedPreview =>
+      'Preview: saving will be connected with the backend.';
+
+  @override
+  String get errClientName => 'Enter the client name.';
 }

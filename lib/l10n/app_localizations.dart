@@ -901,6 +901,594 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Données d’exemple : vos vraies commandes apparaîtront ici.'**
   String get calDemoBadge;
+
+  /// No description provided for @measuresTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Vos gabarits de mesures'**
+  String get measuresTitle;
+
+  /// No description provided for @measuresSubtitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Créez vos propres champs, avec vos mots, vos abréviations et vos symboles.'**
+  String get measuresSubtitle;
+
+  /// No description provided for @catWomen.
+  ///
+  /// In fr, this message translates to:
+  /// **'Femme'**
+  String get catWomen;
+
+  /// No description provided for @catMen.
+  ///
+  /// In fr, this message translates to:
+  /// **'Homme'**
+  String get catMen;
+
+  /// No description provided for @catChild.
+  ///
+  /// In fr, this message translates to:
+  /// **'Enfant'**
+  String get catChild;
+
+  /// No description provided for @childBoy.
+  ///
+  /// In fr, this message translates to:
+  /// **'Garçon'**
+  String get childBoy;
+
+  /// No description provided for @childGirl.
+  ///
+  /// In fr, this message translates to:
+  /// **'Fille'**
+  String get childGirl;
+
+  /// No description provided for @fieldsCount.
+  ///
+  /// In fr, this message translates to:
+  /// **'{count, plural, =0{Aucun champ} =1{1 champ} other{{count} champs}}'**
+  String fieldsCount(int count);
+
+  /// No description provided for @typeOther.
+  ///
+  /// In fr, this message translates to:
+  /// **'Autre'**
+  String get typeOther;
+
+  /// No description provided for @addType.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ajouter un type'**
+  String get addType;
+
+  /// No description provided for @newTypeTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Nouveau type de vêtement'**
+  String get newTypeTitle;
+
+  /// No description provided for @newTypeName.
+  ///
+  /// In fr, this message translates to:
+  /// **'Nom du vêtement'**
+  String get newTypeName;
+
+  /// No description provided for @newTypeHint.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ex. : Pagne, Tailleur…'**
+  String get newTypeHint;
+
+  /// No description provided for @garmentDress.
+  ///
+  /// In fr, this message translates to:
+  /// **'Robe'**
+  String get garmentDress;
+
+  /// No description provided for @garmentSkirt.
+  ///
+  /// In fr, this message translates to:
+  /// **'Jupe'**
+  String get garmentSkirt;
+
+  /// No description provided for @garmentPants.
+  ///
+  /// In fr, this message translates to:
+  /// **'Pantalon'**
+  String get garmentPants;
+
+  /// No description provided for @garmentShorts.
+  ///
+  /// In fr, this message translates to:
+  /// **'Culotte'**
+  String get garmentShorts;
+
+  /// No description provided for @garmentShirt.
+  ///
+  /// In fr, this message translates to:
+  /// **'Chemise'**
+  String get garmentShirt;
+
+  /// No description provided for @garmentKaba.
+  ///
+  /// In fr, this message translates to:
+  /// **'Kaba'**
+  String get garmentKaba;
+
+  /// No description provided for @garmentGang.
+  ///
+  /// In fr, this message translates to:
+  /// **'Gang'**
+  String get garmentGang;
+
+  /// No description provided for @garmentBoubou.
+  ///
+  /// In fr, this message translates to:
+  /// **'Boubou'**
+  String get garmentBoubou;
+
+  /// No description provided for @garmentJacket.
+  ///
+  /// In fr, this message translates to:
+  /// **'Veste'**
+  String get garmentJacket;
+
+  /// No description provided for @seedFieldsDress.
+  ///
+  /// In fr, this message translates to:
+  /// **'Carrure dos|CD|↔;Tour de poitrine|TP|○;Tour de taille|TT|○;Tour de hanches|TH|○;Longueur robe|LR|↕'**
+  String get seedFieldsDress;
+
+  /// No description provided for @seedFieldsPants.
+  ///
+  /// In fr, this message translates to:
+  /// **'Tour de taille|TT|○;Tour de hanches|TH|○;Entrejambe|E|↕;Longueur|L|↕'**
+  String get seedFieldsPants;
+
+  /// No description provided for @seedFieldsShirt.
+  ///
+  /// In fr, this message translates to:
+  /// **'Carrure dos|CD|↔;Tour de poitrine|TP|○;Longueur|L|↕;Manche|M|↕'**
+  String get seedFieldsShirt;
+
+  /// No description provided for @seedFieldsBoubou.
+  ///
+  /// In fr, this message translates to:
+  /// **'Longueur|L|↕;Épaule|ÉP|↔;Manche|M|↕;Tour de poitrine|TP|○'**
+  String get seedFieldsBoubou;
+
+  /// No description provided for @templateDefaultName.
+  ///
+  /// In fr, this message translates to:
+  /// **'Standard'**
+  String get templateDefaultName;
+
+  /// No description provided for @templateNew.
+  ///
+  /// In fr, this message translates to:
+  /// **'Nouveau gabarit'**
+  String get templateNew;
+
+  /// No description provided for @templateDuplicate.
+  ///
+  /// In fr, this message translates to:
+  /// **'Dupliquer'**
+  String get templateDuplicate;
+
+  /// No description provided for @templateRename.
+  ///
+  /// In fr, this message translates to:
+  /// **'Renommer'**
+  String get templateRename;
+
+  /// No description provided for @templateDelete.
+  ///
+  /// In fr, this message translates to:
+  /// **'Supprimer'**
+  String get templateDelete;
+
+  /// No description provided for @templateCopyName.
+  ///
+  /// In fr, this message translates to:
+  /// **'{name} (copie)'**
+  String templateCopyName(String name);
+
+  /// No description provided for @templateNameLabel.
+  ///
+  /// In fr, this message translates to:
+  /// **'Nom du gabarit'**
+  String get templateNameLabel;
+
+  /// No description provided for @templateUnit.
+  ///
+  /// In fr, this message translates to:
+  /// **'Unité'**
+  String get templateUnit;
+
+  /// No description provided for @unitCm.
+  ///
+  /// In fr, this message translates to:
+  /// **'cm'**
+  String get unitCm;
+
+  /// No description provided for @unitIn.
+  ///
+  /// In fr, this message translates to:
+  /// **'pouces'**
+  String get unitIn;
+
+  /// No description provided for @templateReusable.
+  ///
+  /// In fr, this message translates to:
+  /// **'Modèle réutilisable'**
+  String get templateReusable;
+
+  /// No description provided for @templateNoteAdd.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ajouter une note'**
+  String get templateNoteAdd;
+
+  /// No description provided for @templateNoteLabel.
+  ///
+  /// In fr, this message translates to:
+  /// **'Note du gabarit'**
+  String get templateNoteLabel;
+
+  /// No description provided for @templateSchema.
+  ///
+  /// In fr, this message translates to:
+  /// **'Schéma explicatif'**
+  String get templateSchema;
+
+  /// No description provided for @templateSchemaSoon.
+  ///
+  /// In fr, this message translates to:
+  /// **'Bientôt : ajoutez un petit schéma pour vous rappeler où mesurer.'**
+  String get templateSchemaSoon;
+
+  /// No description provided for @fieldAdd.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ajouter un champ'**
+  String get fieldAdd;
+
+  /// No description provided for @fieldEditTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Champ de mesure'**
+  String get fieldEditTitle;
+
+  /// No description provided for @fieldLabel.
+  ///
+  /// In fr, this message translates to:
+  /// **'Libellé'**
+  String get fieldLabel;
+
+  /// No description provided for @fieldLabelHint.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ex. : Carrure dos'**
+  String get fieldLabelHint;
+
+  /// No description provided for @fieldAbbr.
+  ///
+  /// In fr, this message translates to:
+  /// **'Abréviation (facultatif)'**
+  String get fieldAbbr;
+
+  /// No description provided for @fieldAbbrHint.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ex. : CD'**
+  String get fieldAbbrHint;
+
+  /// No description provided for @fieldSymbol.
+  ///
+  /// In fr, this message translates to:
+  /// **'Symbole (facultatif)'**
+  String get fieldSymbol;
+
+  /// No description provided for @fieldNote.
+  ///
+  /// In fr, this message translates to:
+  /// **'Note (facultatif)'**
+  String get fieldNote;
+
+  /// No description provided for @fieldNoteHint.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ex. : de l’épaule à l’épaule'**
+  String get fieldNoteHint;
+
+  /// No description provided for @fieldSave.
+  ///
+  /// In fr, this message translates to:
+  /// **'Enregistrer'**
+  String get fieldSave;
+
+  /// No description provided for @fieldDeleted.
+  ///
+  /// In fr, this message translates to:
+  /// **'Champ supprimé'**
+  String get fieldDeleted;
+
+  /// No description provided for @undo.
+  ///
+  /// In fr, this message translates to:
+  /// **'Annuler'**
+  String get undo;
+
+  /// No description provided for @fieldsEmptyTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Aucun champ pour l’instant'**
+  String get fieldsEmptyTitle;
+
+  /// No description provided for @fieldsEmptyBody.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ajoutez les mesures que vous prenez, avec vos propres mots.'**
+  String get fieldsEmptyBody;
+
+  /// No description provided for @measuresDemo.
+  ///
+  /// In fr, this message translates to:
+  /// **'Exemples de départ : modifiez-les ou supprimez-les librement.'**
+  String get measuresDemo;
+
+  /// No description provided for @reorderHint.
+  ///
+  /// In fr, this message translates to:
+  /// **'Maintenez la poignée et glissez pour réordonner.'**
+  String get reorderHint;
+
+  /// No description provided for @errFieldLabel.
+  ///
+  /// In fr, this message translates to:
+  /// **'Donnez un nom à ce champ.'**
+  String get errFieldLabel;
+
+  /// No description provided for @orderNewTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Nouvelle commande'**
+  String get orderNewTitle;
+
+  /// No description provided for @orderSecClient.
+  ///
+  /// In fr, this message translates to:
+  /// **'Client'**
+  String get orderSecClient;
+
+  /// No description provided for @orderSecGarment.
+  ///
+  /// In fr, this message translates to:
+  /// **'Vêtement'**
+  String get orderSecGarment;
+
+  /// No description provided for @orderSecPhotos.
+  ///
+  /// In fr, this message translates to:
+  /// **'Photos de référence'**
+  String get orderSecPhotos;
+
+  /// No description provided for @orderSecMeasures.
+  ///
+  /// In fr, this message translates to:
+  /// **'Mesures'**
+  String get orderSecMeasures;
+
+  /// No description provided for @orderSecDates.
+  ///
+  /// In fr, this message translates to:
+  /// **'Rendez-vous'**
+  String get orderSecDates;
+
+  /// No description provided for @orderSecPayment.
+  ///
+  /// In fr, this message translates to:
+  /// **'Paiement'**
+  String get orderSecPayment;
+
+  /// No description provided for @orderSecStatus.
+  ///
+  /// In fr, this message translates to:
+  /// **'Statut'**
+  String get orderSecStatus;
+
+  /// No description provided for @orderSecNotes.
+  ///
+  /// In fr, this message translates to:
+  /// **'Notes'**
+  String get orderSecNotes;
+
+  /// No description provided for @orderClientName.
+  ///
+  /// In fr, this message translates to:
+  /// **'Nom du client'**
+  String get orderClientName;
+
+  /// No description provided for @orderClientNameHint.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ex. : Mme Assatou'**
+  String get orderClientNameHint;
+
+  /// No description provided for @orderClientPhone.
+  ///
+  /// In fr, this message translates to:
+  /// **'Téléphone du client'**
+  String get orderClientPhone;
+
+  /// No description provided for @orderCall.
+  ///
+  /// In fr, this message translates to:
+  /// **'Appeler'**
+  String get orderCall;
+
+  /// No description provided for @orderWhatsapp.
+  ///
+  /// In fr, this message translates to:
+  /// **'WhatsApp'**
+  String get orderWhatsapp;
+
+  /// No description provided for @orderPickExisting.
+  ///
+  /// In fr, this message translates to:
+  /// **'Choisir un client existant'**
+  String get orderPickExisting;
+
+  /// No description provided for @orderNoMeasuresHint.
+  ///
+  /// In fr, this message translates to:
+  /// **'Aucun champ défini pour ce vêtement. Créez-les dans l’onglet Mesures.'**
+  String get orderNoMeasuresHint;
+
+  /// No description provided for @orderChooseGarment.
+  ///
+  /// In fr, this message translates to:
+  /// **'Choisissez un type de vêtement pour afficher son gabarit de mesures.'**
+  String get orderChooseGarment;
+
+  /// No description provided for @orderAddPhoto.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ajouter'**
+  String get orderAddPhoto;
+
+  /// No description provided for @orderDeliveryDate.
+  ///
+  /// In fr, this message translates to:
+  /// **'Date de livraison'**
+  String get orderDeliveryDate;
+
+  /// No description provided for @orderPickDate.
+  ///
+  /// In fr, this message translates to:
+  /// **'Choisir une date'**
+  String get orderPickDate;
+
+  /// No description provided for @orderFittings.
+  ///
+  /// In fr, this message translates to:
+  /// **'Essayages'**
+  String get orderFittings;
+
+  /// No description provided for @orderAddFitting.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ajouter un essayage'**
+  String get orderAddFitting;
+
+  /// No description provided for @orderOrderDate.
+  ///
+  /// In fr, this message translates to:
+  /// **'Commande reçue le'**
+  String get orderOrderDate;
+
+  /// No description provided for @orderTotal.
+  ///
+  /// In fr, this message translates to:
+  /// **'Montant total'**
+  String get orderTotal;
+
+  /// No description provided for @orderAdvances.
+  ///
+  /// In fr, this message translates to:
+  /// **'Avances versées'**
+  String get orderAdvances;
+
+  /// No description provided for @orderAddAdvance.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ajouter une avance'**
+  String get orderAddAdvance;
+
+  /// No description provided for @orderAdvanceAmount.
+  ///
+  /// In fr, this message translates to:
+  /// **'Montant de l’avance'**
+  String get orderAdvanceAmount;
+
+  /// No description provided for @orderRemaining.
+  ///
+  /// In fr, this message translates to:
+  /// **'Reste à payer'**
+  String get orderRemaining;
+
+  /// No description provided for @orderPaidInFull.
+  ///
+  /// In fr, this message translates to:
+  /// **'Soldé'**
+  String get orderPaidInFull;
+
+  /// No description provided for @currencyFcfa.
+  ///
+  /// In fr, this message translates to:
+  /// **'F CFA'**
+  String get currencyFcfa;
+
+  /// No description provided for @statusPending.
+  ///
+  /// In fr, this message translates to:
+  /// **'En attente'**
+  String get statusPending;
+
+  /// No description provided for @statusInProgress.
+  ///
+  /// In fr, this message translates to:
+  /// **'En cours'**
+  String get statusInProgress;
+
+  /// No description provided for @statusFitting.
+  ///
+  /// In fr, this message translates to:
+  /// **'Essayage'**
+  String get statusFitting;
+
+  /// No description provided for @statusReady.
+  ///
+  /// In fr, this message translates to:
+  /// **'Prêt'**
+  String get statusReady;
+
+  /// No description provided for @statusDelivered.
+  ///
+  /// In fr, this message translates to:
+  /// **'Livré'**
+  String get statusDelivered;
+
+  /// No description provided for @statusCancelled.
+  ///
+  /// In fr, this message translates to:
+  /// **'Annulé'**
+  String get statusCancelled;
+
+  /// No description provided for @orderNotesHint.
+  ///
+  /// In fr, this message translates to:
+  /// **'Détails, préférences du client…'**
+  String get orderNotesHint;
+
+  /// No description provided for @orderSave.
+  ///
+  /// In fr, this message translates to:
+  /// **'Enregistrer la commande'**
+  String get orderSave;
+
+  /// No description provided for @orderSavedPreview.
+  ///
+  /// In fr, this message translates to:
+  /// **'Aperçu : l’enregistrement sera branché avec le backend.'**
+  String get orderSavedPreview;
+
+  /// No description provided for @errClientName.
+  ///
+  /// In fr, this message translates to:
+  /// **'Entrez le nom du client.'**
+  String get errClientName;
 }
 
 class _AppLocalizationsDelegate

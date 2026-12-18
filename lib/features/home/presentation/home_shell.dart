@@ -9,6 +9,7 @@ import 'package:fileva/features/auth/domain/auth_repository.dart';
 import 'package:fileva/features/auth/presentation/auth_screen.dart';
 import 'package:fileva/features/calendar/presentation/calendar_tab.dart';
 import 'package:fileva/features/home/presentation/widgets/home_header.dart';
+import 'package:fileva/features/measures/presentation/measures_tab.dart';
 import 'package:fileva/features/home/presentation/widgets/profile_avatar.dart';
 import 'package:fileva/features/onboarding/presentation/widgets/onboarding_common.dart';
 import 'package:fileva/features/profile/application/profile_providers.dart';
@@ -39,12 +40,7 @@ class _HomeShellState extends ConsumerState<HomeShell> {
 
     final tabs = <Widget>[
       const CalendarTab(),
-      _ComingSoonTab(
-        icon: Icons.straighten_rounded,
-        title: l10n.homeTabMeasures,
-        body: l10n.comingSoonMeasures,
-        badge: l10n.comingSoonBadge,
-      ),
+      const MeasuresTab(),
       _ComingSoonTab(
         icon: Icons.bar_chart_rounded,
         title: l10n.homeTabDashboard,

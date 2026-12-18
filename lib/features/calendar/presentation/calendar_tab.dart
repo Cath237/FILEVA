@@ -5,6 +5,7 @@ import 'package:fileva/features/calendar/data/demo_events.dart';
 import 'package:fileva/features/calendar/domain/calendar_event.dart';
 import 'package:fileva/features/calendar/presentation/calendar_widgets.dart';
 import 'package:fileva/features/onboarding/presentation/widgets/onboarding_common.dart';
+import 'package:fileva/features/orders/presentation/new_order_screen.dart';
 import 'package:fileva/l10n/app_localizations.dart';
 
 /// Onglet Calendrier : chiffres clés, grille du mois, événements du jour.
@@ -161,14 +162,9 @@ class _CalendarTabState extends State<CalendarTab> {
           right: 16,
           bottom: 16,
           child: FloatingActionButton.extended(
-            onPressed: () => ScaffoldMessenger.of(context)
-              ..hideCurrentSnackBar()
-              ..showSnackBar(
-                SnackBar(
-                  content: Text(l10n.calSoon),
-                  behavior: SnackBarBehavior.floating,
-                ),
-              ),
+            onPressed: () => Navigator.of(context).push<void>(
+              MaterialPageRoute<void>(builder: (_) => const NewOrderScreen()),
+            ),
             backgroundColor: Ob.gold,
             foregroundColor: Ob.brownDeep,
             elevation: 4,
